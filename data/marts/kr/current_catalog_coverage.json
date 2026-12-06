@@ -1,13 +1,13 @@
 {
   "market": "kr",
-  "generated_at": "2026-12-05T23:16:17.769Z",
+  "generated_at": "2026-12-06T23:24:50.836Z",
   "definition": "Current catalog coverage compares SKU identifiers discovered from each configured official Samsung.com KR catalog source with current SKU rows emitted to product_master.",
   "complete": false,
   "catalog_sources_total": 19,
   "catalog_sources_ok": 19,
   "catalog_sources_failed": 0,
-  "discovered_unique_skus": 959,
-  "db_current_unique_skus": 959,
+  "discovered_unique_skus": 983,
+  "db_current_unique_skus": 983,
   "categories": [
     {
       "source_id": "smartphones",
@@ -51,10 +51,11 @@
       "category": "monitors",
       "source_url": "https://www.samsung.com/sec/monitors/all-monitors/",
       "source_status": "ok",
-      "discovered_unique_skus": 134,
-      "db_current_unique_skus": 133,
+      "discovered_unique_skus": 146,
+      "db_current_unique_skus": 144,
       "missing_in_db": [
-        "LS32FM700MF1ME"
+        "LS32FM700MF1ME",
+        "LS32FM700MG1ME"
       ],
       "unexpected_in_db": [],
       "complete": false
@@ -77,8 +78,8 @@
       "category": "refrigerators",
       "source_url": "https://www.samsung.com/sec/refrigerators/all-refrigerators/",
       "source_status": "ok",
-      "discovered_unique_skus": 100,
-      "db_current_unique_skus": 100,
+      "discovered_unique_skus": 131,
+      "db_current_unique_skus": 131,
       "missing_in_db": [],
       "unexpected_in_db": [],
       "complete": true
@@ -101,8 +102,8 @@
       "category": "air-conditioners",
       "source_url": "https://www.samsung.com/sec/air-conditioners/all-air-conditioners/",
       "source_status": "ok",
-      "discovered_unique_skus": 161,
-      "db_current_unique_skus": 161,
+      "discovered_unique_skus": 100,
+      "db_current_unique_skus": 100,
       "missing_in_db": [],
       "unexpected_in_db": [],
       "complete": true
@@ -233,8 +234,8 @@
       "category": "harman-lifestyle-audio",
       "source_url": "https://www.samsung.com/sec/harman-lifestyle-audio/all-harman-lifestyle-audio/",
       "source_status": "ok",
-      "discovered_unique_skus": 82,
-      "db_current_unique_skus": 82,
+      "discovered_unique_skus": 125,
+      "db_current_unique_skus": 125,
       "missing_in_db": [],
       "unexpected_in_db": [],
       "complete": true
