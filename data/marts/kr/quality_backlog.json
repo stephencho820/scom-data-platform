@@ -1,7 +1,7 @@
 {
   "market": "kr",
-  "generated_at": "2026-12-09T02:54:51.287Z",
-  "source_snapshot_at": "2026-12-09T02:41:01.843Z",
+  "generated_at": "2026-12-10T07:08:43.940Z",
+  "source_snapshot_at": "2026-12-10T06:54:45.642Z",
   "ready": false,
   "catalog": {
     "sources_total": 19,
@@ -34,8 +34,8 @@
         "category": "tvs",
         "source_id": "tvs",
         "status": "ok",
-        "discovered_skus": 124,
-        "db_skus": 124,
+        "discovered_skus": 192,
+        "db_skus": 192,
         "complete": true,
         "missing_in_db": [],
         "unexpected_in_db": []
@@ -45,8 +45,8 @@
         "category": "monitors",
         "source_id": "monitors",
         "status": "ok",
-        "discovered_skus": 99,
-        "db_skus": 97,
+        "discovered_skus": 146,
+        "db_skus": 144,
         "complete": false,
         "missing_in_db": [
           "LS32FM700MF1ME",
@@ -70,8 +70,8 @@
         "category": "refrigerators",
         "source_id": "refrigerators",
         "status": "ok",
-        "discovered_skus": 131,
-        "db_skus": 131,
+        "discovered_skus": 100,
+        "db_skus": 100,
         "complete": true,
         "missing_in_db": [],
         "unexpected_in_db": []
@@ -81,8 +81,8 @@
         "category": "laundry",
         "source_id": "laundry",
         "status": "ok",
-        "discovered_skus": 106,
-        "db_skus": 106,
+        "discovered_skus": 100,
+        "db_skus": 100,
         "complete": true,
         "missing_in_db": [],
         "unexpected_in_db": []
@@ -92,8 +92,8 @@
         "category": "air-conditioners",
         "source_id": "air-conditioners",
         "status": "ok",
-        "discovered_skus": 50,
-        "db_skus": 50,
+        "discovered_skus": 161,
+        "db_skus": 161,
         "complete": true,
         "missing_in_db": [],
         "unexpected_in_db": []
@@ -191,8 +191,8 @@
         "category": "air-purifiers",
         "source_id": "air-purifiers",
         "status": "ok",
-        "discovered_skus": 6,
-        "db_skus": 6,
+        "discovered_skus": 4,
+        "db_skus": 4,
         "complete": true,
         "missing_in_db": [],
         "unexpected_in_db": []
@@ -213,8 +213,8 @@
         "category": "harman-lifestyle-audio",
         "source_id": "harman-lifestyle-audio",
         "status": "ok",
-        "discovered_skus": 85,
-        "db_skus": 85,
+        "discovered_skus": 125,
+        "db_skus": 125,
         "complete": true,
         "missing_in_db": [],
         "unexpected_in_db": []
@@ -222,12 +222,22 @@
     ]
   },
   "counts": {
-    "current_products": 1494,
-    "specs_rows": 1494,
-    "support_rows": 1597,
-    "products_missing_specs_or_support": 899
+    "current_products": 1524,
+    "specs_rows": 1524,
+    "support_rows": 1653,
+    "products_missing_specs_or_support": 1126
   },
   "sku_gaps": [
+    {
+      "sku": "AF17B7538GZT",
+      "market_product_key": "AF17B7538GZT",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke 무풍에어컨 클래식 56.9㎡",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af17b7538gz-d2c/AF17B7538GZT/",
+      "has_specs": false,
+      "has_support": false
+    },
     {
       "sku": "AF17BX735NFT",
       "market_product_key": "AF17BX735NFT",
@@ -235,6 +245,16 @@
       "category": "air-conditioners",
       "name": "Bespoke 무풍에어컨 갤러리 청정 56.9㎡",
       "url": "https://www.samsung.com/sec/air-conditioners/package-af17bx735nf-d2c/AF17BX735NFT/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF17BX737WFT",
+      "market_product_key": "AF17BX737WFT",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke 무풍에어컨 갤러리 청정 56.9㎡",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af17bx737wf-d2c/AF17BX737WFT/",
       "has_specs": false,
       "has_support": false
     },
@@ -259,6 +279,36 @@
       "has_support": false
     },
     {
+      "sku": "AF17CX738FZT",
+      "market_product_key": "AF17CX738FZT",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke 무풍에어컨 갤러리 56.9㎡",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af17cx738fzr-d2c/AF17CX738FZT/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF17DX738BZRT",
+      "market_product_key": "AF17DX738BZRT",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke AI 무풍 갤러리 56.9/18.7㎡ (스탠드형 리모컨 포함)",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af17dx738bzrt-d2c/AF17DX738BZRT/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF17DX738VSRT",
+      "market_product_key": "AF17DX738VSRT",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke AI 무풍 갤러리 청정 56.9/18.7㎡ (스탠드형 리모컨 포함)",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af17dx738wsrt-d2c/AF17DX738VSRT/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
       "sku": "AF18BX836NFT",
       "market_product_key": "AF18BX836NFT",
       "business_unit": "DA",
@@ -279,12 +329,212 @@
       "has_support": false
     },
     {
+      "sku": "AF18CX836AFT",
+      "market_product_key": "AF18CX836AFT",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke 무풍에어컨 갤러리 청정 58.5㎡",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af18cx836af-d2c/AF18CX836AFT/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF18DX839WSRT",
+      "market_product_key": "AF18DX839WSRT",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke AI 무풍 갤러리 청정 58.5/18.7㎡ (스탠드형 리모컨 포함)",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af18dx839wsrt-d2c/AF18DX839WSRT/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF18DX936WFT",
+      "market_product_key": "AF18DX936WFT",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke AI 무풍 갤러리 청정 58.5㎡ (스탠드형 리모컨 포함)",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af18dx936wfrt-d2c/AF18DX936WFT/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF19B7534BZT",
+      "market_product_key": "AF19B7534BZT",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke 무풍에어컨 클래식 62.6㎡",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af19b7534bz-d2c/AF19B7534BZT/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF19B7932RFT",
+      "market_product_key": "AF19B7932RFT",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "무풍에어컨 클래식 청정 62.6㎡",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af19b7932rfr-d2c/AF19B7932RFT/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF19B7934TST",
+      "market_product_key": "AF19B7934TST",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke 무풍에어컨 클래식 청정 62.6㎡",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af19b7934ts-d2c/AF19B7934TST/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
       "sku": "AF19BX733EST",
       "market_product_key": "AF19BX733EST",
       "business_unit": "DA",
       "category": "air-conditioners",
       "name": "Bespoke 무풍에어컨 갤러리 청정 62.6㎡",
       "url": "https://www.samsung.com/sec/air-conditioners/package-af19bx733es-d2c/AF19BX733EST/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF19BX735NFT",
+      "market_product_key": "AF19BX735NFT",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke 무풍에어컨 갤러리 청정 62.6㎡",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af19bx735nf-d2c/AF19BX735NFT/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF19CX890AFRT",
+      "market_product_key": "AF19CX890AFRT",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke 무풍에어컨 갤러리 체온풍 청정 62.6/18.7㎡",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af19cx890afr-d2c/AF19CX890AFRT/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF19DX837WFT",
+      "market_product_key": "AF19DX837WFT",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke AI 무풍 갤러리 청정 62.6㎡ (스탠드형 리모컨 포함)",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af19dx837wfrt-d2c/AF19DX837WFT/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF19DX838BZRT",
+      "market_product_key": "AF19DX838BZRT",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke AI 무풍 갤러리 62.6/18.7㎡ (스탠드형 리모컨 포함)",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af19dx838bzrt-d2c/AF19DX838BZRT/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF20BX936ZFT",
+      "market_product_key": "AF20BX936ZFT",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke 무풍에어컨 갤러리 청정 65.9㎡",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af20bx936sf-d2c/AF20BX936ZFT/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF20CX936GFT",
+      "market_product_key": "AF20CX936GFT",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke 무풍에어컨 갤러리 청정 65.9㎡",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af20cx936gf-d2c/AF20CX936GFT/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF20CX939WST",
+      "market_product_key": "AF20CX939WST",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke 무풍에어컨 갤러리 청정 65.9㎡",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af20cx939wsr-d2c/AF20CX939WST/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF20DX936WFT",
+      "market_product_key": "AF20DX936WFT",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke AI 무풍 갤러리 청정 65.9㎡ ( 스탠드형 리모컨 포함)",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af20dx936wfrt-d2c/AF20DX936WFT/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF23BX939VST",
+      "market_product_key": "AF23BX939VST",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke 무풍에어컨 갤러리 청정 75.5㎡",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af23bx939vs-d2c/AF23BX939VST/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF23CX936BFT",
+      "market_product_key": "AF23CX936BFT",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke 무풍에어컨 갤러리 청정 75.5㎡",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af23cx936bf-d2c/AF23CX936BFT/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF25BX934WART",
+      "market_product_key": "AF25BX934WART",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke 무풍에어컨 갤러리 청정 81.8㎡/18.7㎡",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af25bx934war-d2c/AF25BX934WART/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF25CX934AART",
+      "market_product_key": "AF25CX934AART",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke 무풍에어컨 갤러리 청정 81.8/18.7㎡",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af25cx934aar-d2c/AF25CX934AART/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF25DX934WAT",
+      "market_product_key": "AF25DX934WAT",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke AI 무풍 갤러리 청정 81.8㎡ (스탠드형 리모컨 포함)",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af25dx934wart-d2c/AF25DX934WAT/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF60F17D11BRTA",
+      "market_product_key": "AF60F17D11BRTA",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "AI Q9000 56.9/18.7㎡+블루스카이 3100 33.1㎡",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af60f17d11brta-d2c/AF60F17D11BRTA/",
       "has_specs": false,
       "has_support": false
     },
@@ -309,6 +559,36 @@
       "has_support": false
     },
     {
+      "sku": "AF60F17D14B1T",
+      "market_product_key": "AF60F17D14B1T",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "AI Q9000 56.9㎡ (리모컨 포함)",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af60f17d14b1t-d2c/AF60F17D14B1T/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF60F17D14G1T",
+      "market_product_key": "AF60F17D14G1T",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "AI Q9000 56.9㎡ (리모컨 포함)",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af60f17d14g1t-d2c/AF60F17D14G1T/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF60F17D14W1T",
+      "market_product_key": "AF60F17D14W1T",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "AI Q9000 56.9㎡ (리모컨 포함)",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af60f17d14w1t-d2c/AF60F17D14W1T/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
       "sku": "AF60F17D15W1T",
       "market_product_key": "AF60F17D15W1T",
       "business_unit": "DA",
@@ -329,6 +609,16 @@
       "has_support": false
     },
     {
+      "sku": "AF60F19D11GRTA",
+      "market_product_key": "AF60F19D11GRTA",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "AI Q9000 62.6/18.7㎡+블루스카이 3100 33.1㎡",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af60f19d11grta-d2c/AF60F19D11GRTA/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
       "sku": "AF60F19D12WRT",
       "market_product_key": "AF60F19D12WRT",
       "business_unit": "DA",
@@ -339,12 +629,52 @@
       "has_support": false
     },
     {
+      "sku": "AF60F19D14B1T",
+      "market_product_key": "AF60F19D14B1T",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "AI Q9000 62.6㎡ (리모컨 포함)",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af60f19d14b1t-d2c/AF60F19D14B1T/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF60F19D14G1T",
+      "market_product_key": "AF60F19D14G1T",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "AI Q9000 62.6㎡ (리모컨 포함)",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af60f19d14g1t-d2c/AF60F19D14G1T/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF60F19D14W1T",
+      "market_product_key": "AF60F19D14W1T",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "AI Q9000 62.6㎡ (리모컨 포함)",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af60f19d14w1t-d2c/AF60F19D14W1T/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
       "sku": "AF60F19D15W1T",
       "market_product_key": "AF60F19D15W1T",
       "business_unit": "DA",
       "category": "air-conditioners",
       "name": "AI Q9000 청정 62.6㎡ (리모컨 포함)",
       "url": "https://www.samsung.com/sec/air-conditioners/package-af60f19d15w1t-d2c/AF60F19D15W1T/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF60H17D12BRT",
+      "market_product_key": "AF60H17D12BRT",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "AI Q9000 청정 56.9/18.7㎡",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af60h17d12brt-d2c/AF60H17D12BRT/",
       "has_specs": false,
       "has_support": false
     },
@@ -369,6 +699,86 @@
       "has_support": false
     },
     {
+      "sku": "AF70F17D11GRTL",
+      "market_product_key": "AF70F17D11GRTL",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke AI 무풍 클래식 56.9/18.7㎡ (리모컨 포함)+블루스카이 3100 33.1㎡",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af70f17d11grtl-d2c/AF70F17D11GRTL/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF70F17D11GRTM",
+      "market_product_key": "AF70F17D11GRTM",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke AI 무풍 클래식 56.9/18.7㎡ (리모컨 포함)+블루스카이 3100 33.1㎡",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af70f17d11grtm-d2c/AF70F17D11GRTM/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF70F17D11WRTK",
+      "market_product_key": "AF70F17D11WRTK",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke AI 무풍 클래식 56.9/18.7㎡ (리모컨 포함)+블루스카이 3100 33.1㎡",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af70f17d11wrtk-d2c/AF70F17D11WRTK/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF70F17D11WRTM",
+      "market_product_key": "AF70F17D11WRTM",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke AI 무풍 클래식 56.9/18.7㎡ (리모컨 포함)+블루스카이 3100 33.1㎡",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af70f17d11wrtm-d2c/AF70F17D11WRTM/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF70F17D14B1T",
+      "market_product_key": "AF70F17D14B1T",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke AI 무풍 클래식 56.9㎡ (리모컨 포함)",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af70f17d14b1t-d2c/AF70F17D14B1T/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF70F17D14G1T",
+      "market_product_key": "AF70F17D14G1T",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke AI 무풍 클래식 56.9㎡ (리모컨 포함)",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af70f17d14g1t-d2c/AF70F17D14G1T/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF70F17D14L1T",
+      "market_product_key": "AF70F17D14L1T",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke AI 무풍 클래식 56.9㎡ (리모컨 포함)",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af70f17d14l1t-d2c/AF70F17D14L1T/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF70F17D14W1T",
+      "market_product_key": "AF70F17D14W1T",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke AI 무풍 클래식 56.9㎡ (리모컨 포함)",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af70f17d14w1t-d2c/AF70F17D14W1T/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
       "sku": "AF70F17D24ER1T",
       "market_product_key": "AF70F17D24ER1T",
       "business_unit": "DA",
@@ -379,12 +789,32 @@
       "has_support": false
     },
     {
+      "sku": "AF70F17D24I11T",
+      "market_product_key": "AF70F17D24I11T",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke AI 무풍 클래식 56.9㎡ (리모컨 포함)",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af70f17d24i11t-d2c/AF70F17D24I11T/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
       "sku": "AF70F17D24IR1T",
       "market_product_key": "AF70F17D24IR1T",
       "business_unit": "DA",
       "category": "air-conditioners",
       "name": "Bespoke AI 무풍 클래식 56.9/18.7㎡ (리모컨 포함)",
       "url": "https://www.samsung.com/sec/air-conditioners/package-af70f17d24ir1t-d2c/AF70F17D24IR1T/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF70F17D24LRT",
+      "market_product_key": "AF70F17D24LRT",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke AI 무풍 클래식 56.9/18.7㎡ (리모컨 포함)",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af70f17d24lrt-d2c/AF70F17D24LRT/",
       "has_specs": false,
       "has_support": false
     },
@@ -409,12 +839,92 @@
       "has_support": false
     },
     {
+      "sku": "AF70F17D24WRT2",
+      "market_product_key": "AF70F17D24WRT2",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke AI 무풍 클래식 56.9/18.7㎡+블루스카이 3100 33.1㎡",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af70f17d24wrt2-d2c/AF70F17D24WRT2/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF70F17D24WRTL",
+      "market_product_key": "AF70F17D24WRTL",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke AI 무풍 클래식 56.9/18.7㎡ (리모컨 포함)+블루스카이 3100 33.1㎡",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af70f17d24wrtl-d2c/AF70F17D24WRTL/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF70F17D25WRT",
+      "market_product_key": "AF70F17D25WRT",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke AI 무풍 클래식 청정 56.9/18.7㎡ (리모컨 포함)",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af70f17d25wrt-d2c/AF70F17D25WRT/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
       "sku": "AF70F19D11GRT",
       "market_product_key": "AF70F19D11GRT",
       "business_unit": "DA",
       "category": "air-conditioners",
       "name": "Bespoke AI 무풍 클래식 62.6/18.7㎡ (리모컨 포함)",
       "url": "https://www.samsung.com/sec/air-conditioners/package-af70f19d11wrt-d2c/AF70F19D11GRT/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF70F19D14B1T",
+      "market_product_key": "AF70F19D14B1T",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke AI 무풍 클래식 62.6㎡ (리모컨 포함)",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af70f19d14b1t-d2c/AF70F19D14B1T/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF70F19D14G1T",
+      "market_product_key": "AF70F19D14G1T",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke AI 무풍 클래식 62.6㎡ (리모컨 포함)",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af70f19d14g1t-d2c/AF70F19D14G1T/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF70F19D14L1T",
+      "market_product_key": "AF70F19D14L1T",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke AI 무풍 클래식 62.6㎡ (리모컨 포함)",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af70f19d14l1t-d2c/AF70F19D14L1T/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF70F19D14W1T",
+      "market_product_key": "AF70F19D14W1T",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke AI 무풍 클래식 62.6㎡ (리모컨 포함)",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af70f19d14w1t-d2c/AF70F19D14W1T/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF70F19D24ER1T",
+      "market_product_key": "AF70F19D24ER1T",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke AI 무풍 클래식 62.6/18.7㎡ (리모컨 포함)",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af70f19d24er1t-d2c/AF70F19D24ER1T/",
       "has_specs": false,
       "has_support": false
     },
@@ -449,12 +959,142 @@
       "has_support": false
     },
     {
+      "sku": "AF70F19D24LRT1",
+      "market_product_key": "AF70F19D24LRT1",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke AI 무풍 클래식 62.6/18.7㎡ (리모컨 미포함)",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af70f19d24lrt-d2c/AF70F19D24LRT1/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
       "sku": "AF70F19D24R1T",
       "market_product_key": "AF70F19D24R1T",
       "business_unit": "DA",
       "category": "air-conditioners",
       "name": "Bespoke AI 무풍 클래식 62.6㎡ (리모컨 포함)",
       "url": "https://www.samsung.com/sec/air-conditioners/package-af70f19d24r1t-d2c/AF70F19D24R1T/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF70F19D24RRT",
+      "market_product_key": "AF70F19D24RRT",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke AI 무풍 클래식 62.6/18.7㎡ (리모컨 포함)",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af70f19d24rrt-d2c/AF70F19D24RRT/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF70F19D25BRT",
+      "market_product_key": "AF70F19D25BRT",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke AI 무풍 클래식 청정 62.6/18.7㎡ (리모컨 포함)",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af70f19d25wrt-d2c/AF70F19D25BRT/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF70F19D25WRTK",
+      "market_product_key": "AF70F19D25WRTK",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke AI 무풍 클래식 청정 62.6/18.7㎡ (리모컨 포함)+블루스카이 3100 33.1㎡",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af70f19d25wrtk-d2c/AF70F19D25WRTK/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF80F17D21CRT",
+      "market_product_key": "AF80F17D21CRT",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke AI 무풍콤보 갤러리 56.9/18.7㎡ (리모컨 포함)",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af80f17d21crt-d2c/AF80F17D21CRT/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF80F17D22WRT",
+      "market_product_key": "AF80F17D22WRT",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke AI 무풍콤보 갤러리 청정 56.9/18.7㎡ (리모컨 포함)",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af80f17d22wrt-d2c/AF80F17D22WRT/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF80F17D22WRTK",
+      "market_product_key": "AF80F17D22WRTK",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke AI 무풍콤보 갤러리 청정 56.9/18.7㎡ (리모컨 포함)+블루스카이 3100 33.1㎡",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af80f17d22wrtk-d2c/AF80F17D22WRTK/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF80F17D23WRT",
+      "market_product_key": "AF80F17D23WRT",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke AI 무풍콤보 갤러리 청정 56.9/18.7㎡ (리모컨 포함)",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af80f17d23wrt-d2c/AF80F17D23WRT/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF80F18D24CRT",
+      "market_product_key": "AF80F18D24CRT",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke AI 무풍콤보 갤러리 58.5/18.7㎡ (리모컨 포함)",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af80f18d25wrta-d2c/AF80F18D24CRT/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF80F18D25WRT",
+      "market_product_key": "AF80F18D25WRT",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke AI 무풍콤보 갤러리 청정 58.5/18.7㎡ (리모컨 포함)",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af80f18d25wrta-d2c/AF80F18D25WRT/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF80F18D25WRTL",
+      "market_product_key": "AF80F18D25WRTL",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke AI 무풍콤보 갤러리 청정 58.5/18.7㎡ (리모컨 포함)+블루스카이 3100 33.1㎡",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af80f18d25wrtl-d2c/AF80F18D25WRTL/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF80F18D27CRT",
+      "market_product_key": "AF80F18D27CRT",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke AI 무풍콤보 갤러리 58.5/18.7㎡ (리모컨 포함)",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af80f18d27crt-d2c/AF80F18D27CRT/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF80F18D28WRTL",
+      "market_product_key": "AF80F18D28WRTL",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke AI 무풍콤보 갤러리 청정 58.5/18.7㎡ (리모컨 포함)+블루스카이 3100 33.1㎡",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af80f18d28wrtl-d2c/AF80F18D28WRTL/",
       "has_specs": false,
       "has_support": false
     },
@@ -469,6 +1109,106 @@
       "has_support": false
     },
     {
+      "sku": "AF80F19D24CRT",
+      "market_product_key": "AF80F19D24CRT",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke AI 무풍콤보 갤러리 62.6/18.7㎡ (리모컨 포함)",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af80f19d24crt-d2c/AF80F19D24CRT/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF80F19D25BRT",
+      "market_product_key": "AF80F19D25BRT",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke AI 무풍콤보 갤러리 청정 62.6/18.7㎡ (리모컨 포함)",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af80f19d25wrt-d2c/AF80F19D25BRT/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF80F19D25BRTM",
+      "market_product_key": "AF80F19D25BRTM",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke AI 무풍콤보 갤러리 청정 62.6/18.7㎡ (리모컨 포함)+블루스카이 3100 33.1㎡",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af80f19d25brtm-d2c/AF80F19D25BRTM/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF80F19D25WRTK",
+      "market_product_key": "AF80F19D25WRTK",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke AI 무풍콤보 갤러리 청정 62.6/18.7㎡ (리모컨 포함)+블루스카이 3100 33.1㎡",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af80f19d25wrtk-d2c/AF80F19D25WRTK/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF80F19D25WRTM",
+      "market_product_key": "AF80F19D25WRTM",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke AI 무풍콤보 갤러리 청정 62.6/18.7㎡ (리모컨 포함)+블루스카이 3100 33.1㎡",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af80f19d25wrtm-d2c/AF80F19D25WRTM/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF80F19D26WRT",
+      "market_product_key": "AF80F19D26WRT",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke AI 무풍콤보 갤러리 청정 62.6/18.7㎡ (리모컨 포함)",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af80f19d26wrt-d2c/AF80F19D26WRT/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF80F20D27CRT1",
+      "market_product_key": "AF80F20D27CRT1",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke AI 무풍콤보 갤러리 65.9/18.7㎡ (리모컨 미포함)",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af80f20d27crt-d2c/AF80F20D27CRT1/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF80F20D28WRT",
+      "market_product_key": "AF80F20D28WRT",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke AI 무풍콤보 갤러리 청정 65.9/18.7㎡ (리모컨 포함)",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af80f20d28wrt-d2c/AF80F20D28WRT/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF80F25D28BRT",
+      "market_product_key": "AF80F25D28BRT",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke AI 무풍콤보 갤러리 청정 81.8/18.7㎡ (리모컨 포함)",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af80f25d28brt-d2c/AF80F25D28BRT/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF80F25D29WRT",
+      "market_product_key": "AF80F25D29WRT",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke AI 무풍콤보 갤러리 청정 81.8/18.7㎡ (리모컨 포함)",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af80f25d29wrt-d2c/AF80F25D29WRT/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
       "sku": "AF90H17D24GRT",
       "market_product_key": "AF90H17D24GRT",
       "business_unit": "DA",
@@ -479,12 +1219,42 @@
       "has_support": false
     },
     {
+      "sku": "AF90H17D24GRTF",
+      "market_product_key": "AF90H17D24GRTF",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke AI 무풍콤보 갤러리 프로 56.9/18.7㎡+Infinite AI 공기청정기 (33㎡, 리유저블 필터)",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af90h17d24grtf-d2c/AF90H17D24GRTF/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF90H17D24SRT",
+      "market_product_key": "AF90H17D24SRT",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke AI 무풍콤보 갤러리 프로 56.9/18.7㎡",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af90h17d24srt-d2c/AF90H17D24SRT/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
       "sku": "AF90H17D27GRT",
       "market_product_key": "AF90H17D27GRT",
       "business_unit": "DA",
       "category": "air-conditioners",
       "name": "Bespoke AI 무풍콤보 갤러리 프로 56.9/18.7㎡",
       "url": "https://www.samsung.com/sec/air-conditioners/package-af90h17d27grt-d2c/AF90H17D27GRT/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF90H17D27SRT",
+      "market_product_key": "AF90H17D27SRT",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke AI 무풍콤보 갤러리 프로 56.9/18.7㎡",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af90h17d27srt-d2c/AF90H17D27SRT/",
       "has_specs": false,
       "has_support": false
     },
@@ -505,6 +1275,56 @@
       "category": "air-conditioners",
       "name": "Bespoke AI 무풍콤보 갤러리 프로 청정 56.9/18.7㎡",
       "url": "https://www.samsung.com/sec/air-conditioners/package-af90h17d35wrt-d2c/AF90H17D35WRT/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF90H17D35WRZF",
+      "market_product_key": "AF90H17D35WRZF",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke AI 무풍콤보 갤러리 프로 청정 56.9/18.7㎡ (선매립)+Infinite AI 공기청정기 (33㎡, 리유저블 필터)",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af90h17d35wrtf-d2c/AF90H17D35WRZF/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF90H17D38ERT",
+      "market_product_key": "AF90H17D38ERT",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke AI 무풍콤보 갤러리 프로 청정 56.9/18.7㎡",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af90h17d38ert-d2c/AF90H17D38ERT/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF90H17D38WRT",
+      "market_product_key": "AF90H17D38WRT",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke AI 무풍콤보 갤러리 프로 청정 56.9/18.7㎡",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af90h17d38wrt-d2c/AF90H17D38WRT/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF90H19D24GRT",
+      "market_product_key": "AF90H19D24GRT",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke AI 무풍콤보 갤러리 프로 62.6/18.7㎡",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af90h19d24grt-d2c/AF90H19D24GRT/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF90H19D24SRT",
+      "market_product_key": "AF90H19D24SRT",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke AI 무풍콤보 갤러리 프로 62.6/18.7㎡",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af90h19d24srt-d2c/AF90H19D24SRT/",
       "has_specs": false,
       "has_support": false
     },
@@ -549,6 +1369,26 @@
       "has_support": false
     },
     {
+      "sku": "AF90H19D35WRTA",
+      "market_product_key": "AF90H19D35WRTA",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke AI 무풍콤보 갤러리 프로 청정 62.6/18.7㎡+인버터 제습기 23L",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af90h19d35wrta-d2c/AF90H19D35WRTA/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF90H19D35WRTF",
+      "market_product_key": "AF90H19D35WRTF",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke AI 무풍콤보 갤러리 프로 청정 62.6/18.7㎡+Infinite AI 공기청정기 (33㎡, 리유저블 필터)",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af90h19d35wrtf-d2c/AF90H19D35WRTF/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
       "sku": "AF90H19D38WRT",
       "market_product_key": "AF90H19D38WRT",
       "business_unit": "DA",
@@ -559,12 +1399,82 @@
       "has_support": false
     },
     {
+      "sku": "AF90H19D38WRTA",
+      "market_product_key": "AF90H19D38WRTA",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke AI 무풍콤보 갤러리 프로 청정 62.6/18.7㎡+인버터 제습기 23L",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af90h19d38wrta-d2c/AF90H19D38WRTA/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF90H19D38WRTF",
+      "market_product_key": "AF90H19D38WRTF",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke AI 무풍콤보 갤러리 프로 청정 62.6/18.7㎡+Infinite AI 공기청정기 (33㎡, 리유저블 필터)",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af90h19d38wrtf-d2c/AF90H19D38WRTF/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF90H22D35ERT",
+      "market_product_key": "AF90H22D35ERT",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke AI 무풍콤보 갤러리 프로 청정 74.5/18.7㎡",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af90h22d35ert-d2c/AF90H22D35ERT/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF90H22D35WRT",
+      "market_product_key": "AF90H22D35WRT",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke AI 무풍콤보 갤러리 프로 청정 74.5/18.7㎡",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af90h22d35wrt-d2c/AF90H22D35WRT/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF90H22D36WRT",
+      "market_product_key": "AF90H22D36WRT",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke AI 무풍콤보 갤러리 프로 청정 74.5/18.7㎡",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af90h22d36wrt-d2c/AF90H22D36WRT/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
       "sku": "AF90H25D36WRT",
       "market_product_key": "AF90H25D36WRT",
       "business_unit": "DA",
       "category": "air-conditioners",
       "name": "Bespoke AI 무풍콤보 갤러리 프로 청정 81.8/18.7㎡",
       "url": "https://www.samsung.com/sec/air-conditioners/package-af90h25d36wrt-d2c/AF90H25D36WRT/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF90H25D36WRTA",
+      "market_product_key": "AF90H25D36WRTA",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke AI 무풍콤보 갤러리 프로 청정 81.8/18.7㎡+인버터 제습기 23L",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af90h25d36wrta-d2c/AF90H25D36WRTA/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AF90H25D36WRTF",
+      "market_product_key": "AF90H25D36WRTF",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke AI 무풍콤보 갤러리 프로 청정 81.8/18.7㎡+Infinite AI 공기청정기 (33㎡, 리유저블 필터)",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-af90h25d36wrtf-d2c/AF90H25D36WRTF/",
       "has_specs": false,
       "has_support": false
     },
@@ -609,12 +1519,172 @@
       "has_support": false
     },
     {
+      "sku": "AR07B9350GBT",
+      "market_product_key": "AR07B9350GBT",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke 무풍에어컨 벽걸이 와이드 청정 24.4㎡",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-ar07b9350gbt-d2c/AR07B9350GBT/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AR07C9181HZT",
+      "market_product_key": "AR07C9181HZT",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "무풍에어컨 벽걸이 냉난방 22㎡",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-ar07c9181hzt-d2c/AR07C9181HZT/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AR07D9150HAT",
+      "market_product_key": "AR07D9150HAT",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "무풍에어컨 벽걸이 와이드 청정 24.4㎡",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-ar07d9150hat-d2c/AR07D9150HAT/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AR07D9150HZT",
+      "market_product_key": "AR07D9150HZT",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "무풍에어컨 벽걸이 슬림 24.4㎡",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-ar07d9150hzt-d2c/AR07D9150HZT/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AR07D9181HZT",
+      "market_product_key": "AR07D9181HZT",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "무풍에어컨 벽걸이 냉난방 24.4㎡",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-ar07d9181hzt-d2c/AR07D9181HZT/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AR09B9150HZT",
+      "market_product_key": "AR09B9150HZT",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "무풍에어컨 벽걸이 와이드 29.3㎡",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-ar09b9150hzt-d2c/AR09B9150HZT/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AR09C9180HZT",
+      "market_product_key": "AR09C9180HZT",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "무풍에어컨 벽걸이 냉난방 29.3㎡",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-ar09c9180hzt-d2c/AR09C9180HZT/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AR11C9180HZT",
+      "market_product_key": "AR11C9180HZT",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "무풍에어컨 벽걸이 냉난방 38.2㎡",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-ar11c9180hzt-d2c/AR11C9180HZT/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AR13D9150HZT",
+      "market_product_key": "AR13D9150HZT",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "무풍에어컨 벽걸이 와이드 42.3㎡",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-ar13d9150hzt-d2c/AR13D9150HZT/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AR15D9150HZT",
+      "market_product_key": "AR15D9150HZT",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "무풍에어컨 벽걸이 와이드 48.8㎡",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-ar15d9150hzt-d2c/AR15D9150HZT/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AR40H06D01TT",
+      "market_product_key": "AR40H06D01TT",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "에어컨 벽걸이 18.7㎡",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-ar40h06d01tt-d2c/AR40H06D01TT/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AR50F07D01HT",
+      "market_product_key": "AR50F07D01HT",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "벽걸이 에어컨 24.4㎡",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-ar50f07d01ht-d2c/AR50F07D01HT/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AR50F09D01HT",
+      "market_product_key": "AR50F09D01HT",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "벽걸이 에어컨 29.3㎡",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-ar50f09d01ht-d2c/AR50F09D01HT/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AR50F10D13HT",
+      "market_product_key": "AR50F10D13HT",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "벽걸이 에어컨 31.7㎡ (리모컨 포함)",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-ar50f10d13h-d2c/AR50F10D13HT/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AR60F07C11WT",
+      "market_product_key": "AR60F07C11WT",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "AI 무풍콤보 벽걸이 냉난방 22㎡ (리모컨 포함)",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-ar60f07c11wt-d2c/AR60F07C11WT/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
       "sku": "AR60F07C12WT",
       "market_product_key": "AR60F07C12WT",
       "business_unit": "DA",
       "category": "air-conditioners",
       "name": "AI 무풍콤보 벽걸이 냉난방 24.4㎡ (리모컨 포함)",
       "url": "https://www.samsung.com/sec/air-conditioners/package-ar60f07c12wt-d2c/AR60F07C12WT/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AR60F07C14WT",
+      "market_product_key": "AR60F07C14WT",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "AI 무풍콤보 벽걸이 냉난방 24.4㎡ (리모컨 포함)",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-ar60f07c14wt-d2c/AR60F07C14WT/",
       "has_specs": false,
       "has_support": false
     },
@@ -739,6 +1809,46 @@
       "has_support": false
     },
     {
+      "sku": "ARCAVR11EU",
+      "market_product_key": "ARCAVR11EU",
+      "business_unit": "HARMAN",
+      "category": "harman-lifestyle-audio",
+      "name": "ARCAM AVR11 AV 리시버",
+      "url": "https://www.samsung.com/sec/harman-lifestyle-audio/arcam-avreciever-avr11-d2c/ARCAVR11EU/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "ARCSA35EU",
+      "market_product_key": "ARCSA35EU",
+      "business_unit": "HARMAN",
+      "category": "harman-lifestyle-audio",
+      "name": "ARCAM SA35 스트리밍 인티앰프",
+      "url": "https://www.samsung.com/sec/harman-lifestyle-audio/arcam-avreciever-sa35-d2c/ARCSA35EU/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "ARCSA45EU",
+      "market_product_key": "ARCSA45EU",
+      "business_unit": "HARMAN",
+      "category": "harman-lifestyle-audio",
+      "name": "ARCAM SA45 스트리밍 인티앰프",
+      "url": "https://www.samsung.com/sec/harman-lifestyle-audio/arcam-avreciever-sa45-d2c/ARCSA45EU/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AW06C7155EWAZ",
+      "market_product_key": "AW06C7155EWAZ",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke 무풍에어컨 윈도우핏 19.2㎡ (매립형)",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-aw06c7155ewaz-d2c/AW06C7155EWAZ/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
       "sku": "AW06C7155GWAZ",
       "market_product_key": "AW06C7155GWAZ",
       "business_unit": "DA",
@@ -749,42 +1859,42 @@
       "has_support": false
     },
     {
+      "sku": "AW06C7155TWAZ",
+      "market_product_key": "AW06C7155TWAZ",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke 무풍에어컨 윈도우핏 19.2㎡ (매립형)",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-aw06c7155twaz-d2c/AW06C7155TWAZ/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AW06C7155W18V",
+      "market_product_key": "AW06C7155W18V",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke 무풍에어컨 윈도우핏 19.2㎡ (매립형) + 인버터 제습기 18L",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-aw06c7155w18v-d2c/AW06C7155W18V/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "AW06C7155W23V",
+      "market_product_key": "AW06C7155W23V",
+      "business_unit": "DA",
+      "category": "air-conditioners",
+      "name": "Bespoke 무풍에어컨 윈도우핏 19.2㎡ (매립형) + 인버터 제습기 23L",
+      "url": "https://www.samsung.com/sec/air-conditioners/package-aw06c7155w23v-d2c/AW06C7155W23V/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
       "sku": "AW06C7155WWAZ",
       "market_product_key": "AW06C7155WWAZ",
       "business_unit": "DA",
       "category": "air-conditioners",
       "name": "Bespoke 무풍에어컨 윈도우핏 19.2㎡ (매립형)",
       "url": "https://www.samsung.com/sec/air-conditioners/package-aw06c7155wwaz-d2c/AW06C7155WWAZ/",
-      "has_specs": false,
-      "has_support": false
-    },
-    {
-      "sku": "BRB70F26D3F0",
-      "market_product_key": "BRB70F26D3F0",
-      "business_unit": "DA",
-      "category": "refrigerators",
-      "name": "빌트인 냉장고 259L",
-      "url": "https://www.samsung.com/sec/refrigerators/bottom-mount-freezer-brb70f26d3f0-d2c/BRB70F26D3F0/",
-      "has_specs": false,
-      "has_support": false
-    },
-    {
-      "sku": "BRB80F26A2F0",
-      "market_product_key": "BRB80F26A2F0",
-      "business_unit": "DA",
-      "category": "refrigerators",
-      "name": "빌트인 냉장고 256L",
-      "url": "https://www.samsung.com/sec/refrigerators/bottom-mount-freezer-brb80f26a2f0-d2c/BRB80F26A2F0/",
-      "has_specs": false,
-      "has_support": false
-    },
-    {
-      "sku": "BRF425220AP",
-      "market_product_key": "BRF425220AP",
-      "business_unit": "DA",
-      "category": "refrigerators",
-      "name": "셰프컬렉션 T-Type 냉장고 621L",
-      "url": "https://www.samsung.com/sec/refrigerators/brf425220ap-d2c/BRF425220AP/",
       "has_specs": false,
       "has_support": false
     },
@@ -835,7 +1945,7 @@
       "category": "cooking-appliances",
       "name": "인덕션",
       "url": "https://www.samsung.com/sec/cooking-appliances/cooktop-cc70h63w1b-d2c/CC70H63W1B/",
-      "has_specs": false,
+      "has_specs": true,
       "has_support": false
     },
     {
@@ -1019,16 +2129,6 @@
       "has_support": false
     },
     {
-      "sku": "DV20CB8890BVL",
-      "market_product_key": "DV20CB8890BVL",
-      "business_unit": "DA",
-      "category": "laundry",
-      "name": "Bespoke AI 건조기 20kg+상단 설치 키트",
-      "url": "https://www.samsung.com/sec/laundry/package-dv20cb8890bgl-d2c/DV20CB8890BVL/",
-      "has_specs": false,
-      "has_support": false
-    },
-    {
       "sku": "DV21DG8200BV",
       "market_product_key": "DV21DG8200BV",
       "business_unit": "DA",
@@ -1125,16 +2225,6 @@
       "category": "laundry",
       "name": "인버터 건조기 9 kg+상단 설치 키트",
       "url": "https://www.samsung.com/sec/laundry/package-dv90t5540bvs-d2c/DV90T5540BVS/",
-      "has_specs": false,
-      "has_support": false
-    },
-    {
-      "sku": "DV90TA040TE",
-      "market_product_key": "DV90TA040TE",
-      "business_unit": "DA",
-      "category": "laundry",
-      "name": "건조기 9kg",
-      "url": "https://www.samsung.com/sec/laundry/dryer-dv90ta040ae-d2c/DV90TA040TE/",
       "has_specs": false,
       "has_support": false
     },
@@ -1349,26 +2439,6 @@
       "has_support": false
     },
     {
-      "sku": "HD2018KH",
-      "market_product_key": "HD2018KH",
-      "business_unit": "DA",
-      "category": "air-purifiers",
-      "name": "스마트홈 어댑터",
-      "url": "https://www.samsung.com/sec/air-purifiers/accessory-hd2018kh/HD2018KH/",
-      "has_specs": false,
-      "has_support": false
-    },
-    {
-      "sku": "HD39J1230KW",
-      "market_product_key": "HD39J1230KW",
-      "business_unit": "DA",
-      "category": "air-purifiers",
-      "name": "스마트홈 동글",
-      "url": "https://www.samsung.com/sec/air-purifiers/hd39j1230kw/HD39J1230KW/",
-      "has_specs": false,
-      "has_support": false
-    },
-    {
       "sku": "HKAURAS4BLKAS",
       "market_product_key": "HKAURAS4BLKAS",
       "business_unit": "HARMAN",
@@ -1385,6 +2455,46 @@
       "category": "harman-lifestyle-audio",
       "name": "하만카돈 AURA STUDIO 5 블루투스 스피커",
       "url": "https://www.samsung.com/sec/harman-lifestyle-audio/hk-speaker-auras5-d2c/HKAURAS5BLKAS/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "HKCITA1100-SUB",
+      "market_product_key": "HKCITA1100-SUB",
+      "business_unit": "HARMAN",
+      "category": "harman-lifestyle-audio",
+      "name": "하만카돈 CITATION 멀티빔 1100 + 우퍼 패키지",
+      "url": "https://www.samsung.com/sec/harman-lifestyle-audio/package-hkcita1100-sub-d2c/HKCITA1100-SUB/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "HKCITA1100-SUB-SUR",
+      "market_product_key": "HKCITA1100-SUB-SUR",
+      "business_unit": "HARMAN",
+      "category": "harman-lifestyle-audio",
+      "name": "하만카돈 CITATION 멀티빔 1100 홈시네마 패키지",
+      "url": "https://www.samsung.com/sec/harman-lifestyle-audio/package-hkcita1100-sub-surr-d2c/HKCITA1100-SUB-SUR/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "HKCITAB1100-SUB",
+      "market_product_key": "HKCITAB1100-SUB",
+      "business_unit": "HARMAN",
+      "category": "harman-lifestyle-audio",
+      "name": "하만카돈 CITATION 멀티빔 1100 + 우퍼 패키지",
+      "url": "https://www.samsung.com/sec/harman-lifestyle-audio/package-hkcitamb1100-sub-d2c/HKCITAB1100-SUB/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "HKCITAB1100-SUB-SR",
+      "market_product_key": "HKCITAB1100-SUB-SR",
+      "business_unit": "HARMAN",
+      "category": "harman-lifestyle-audio",
+      "name": "하만카돈 CITATION 멀티빔 1100 홈시네마 패키지",
+      "url": "https://www.samsung.com/sec/harman-lifestyle-audio/package-hkcitamb1100-sub-surr-d2c/HKCITAB1100-SUB-SR/",
       "has_specs": false,
       "has_support": false
     },
@@ -1869,6 +2979,26 @@
       "has_support": false
     },
     {
+      "sku": "JBL4312GBLK",
+      "market_product_key": "JBL4312GBLK",
+      "business_unit": "HARMAN",
+      "category": "harman-lifestyle-audio",
+      "name": "JBL 4312G 프리미엄 스피커",
+      "url": "https://www.samsung.com/sec/harman-lifestyle-audio/jbl-speaker-4312g-d2c/JBL4312GBLK/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "JBL4329PWALAS",
+      "market_product_key": "JBL4329PWALAS",
+      "business_unit": "HARMAN",
+      "category": "harman-lifestyle-audio",
+      "name": "JBL 4329P 올인원 뮤직 시스템",
+      "url": "https://www.samsung.com/sec/harman-lifestyle-audio/jbl-speaker-4329p-d2c/JBL4329PWALAS/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
       "sku": "JBLAUTH200BLKAS",
       "market_product_key": "JBLAUTH200BLKAS",
       "business_unit": "HARMAN",
@@ -2049,6 +3179,26 @@
       "has_support": false
     },
     {
+      "sku": "JBLCHARGE6BLK",
+      "market_product_key": "JBLCHARGE6BLK",
+      "business_unit": "HARMAN",
+      "category": "harman-lifestyle-audio",
+      "name": "JBL CHARGE6 블루투스 스피커",
+      "url": "https://www.samsung.com/sec/harman-lifestyle-audio/jbl-speaker-charge6-d2c/JBLCHARGE6BLK/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "JBLCHARGEES2",
+      "market_product_key": "JBLCHARGEES2",
+      "business_unit": "HARMAN",
+      "category": "harman-lifestyle-audio",
+      "name": "JBL CHARGE ESSENTIAL 2 블루투스 스피커",
+      "url": "https://www.samsung.com/sec/harman-lifestyle-audio/jbl-speaker-charge-essential2-d2c/JBLCHARGEES2/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
       "sku": "JBLCLIP5BLK",
       "market_product_key": "JBLCLIP5BLK",
       "business_unit": "HARMAN",
@@ -2069,12 +3219,32 @@
       "has_support": false
     },
     {
+      "sku": "JBLFLIP6PINK",
+      "market_product_key": "JBLFLIP6PINK",
+      "business_unit": "HARMAN",
+      "category": "harman-lifestyle-audio",
+      "name": "JBL FLIP 6 블루투스 스피커",
+      "url": "https://www.samsung.com/sec/harman-lifestyle-audio/jbl-speaker-flip6-d2c/JBLFLIP6PINK/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
       "sku": "JBLFLIP7BLK",
       "market_product_key": "JBLFLIP7BLK",
       "business_unit": "HARMAN",
       "category": "harman-lifestyle-audio",
       "name": "JBL FLIP 7 블루투스 스피커",
       "url": "https://www.samsung.com/sec/harman-lifestyle-audio/jbl-speaker-flip7-d2c/JBLFLIP7BLK/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "JBLGO4BLK",
+      "market_product_key": "JBLGO4BLK",
+      "business_unit": "HARMAN",
+      "category": "harman-lifestyle-audio",
+      "name": "JBL GO 4 포터블 블루투스 스피커",
+      "url": "https://www.samsung.com/sec/harman-lifestyle-audio/jbl-speaker-go4-d2c/JBLGO4BLK/",
       "has_specs": false,
       "has_support": false
     },
@@ -2109,6 +3279,16 @@
       "has_support": false
     },
     {
+      "sku": "JBLJR310BLU",
+      "market_product_key": "JBLJR310BLU",
+      "business_unit": "HARMAN",
+      "category": "harman-lifestyle-audio",
+      "name": "JBL JR310 키즈 헤드폰",
+      "url": "https://www.samsung.com/sec/harman-lifestyle-audio/jbl-headphone-jr310-d2c/JBLJR310BLU/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
       "sku": "JBLJR320BLU",
       "market_product_key": "JBLJR320BLU",
       "business_unit": "HARMAN",
@@ -2135,6 +3315,26 @@
       "category": "harman-lifestyle-audio",
       "name": "JBL L100 80주년 기념 프리미엄 스피커",
       "url": "https://www.samsung.com/sec/harman-lifestyle-audio/jbl-speaker-l100-80-d2c/JBLL100ANNIV80BRN/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "JBLL100MK2BLK",
+      "market_product_key": "JBLL100MK2BLK",
+      "business_unit": "HARMAN",
+      "category": "harman-lifestyle-audio",
+      "name": "JBL L100 MK2 프리미엄 스피커",
+      "url": "https://www.samsung.com/sec/harman-lifestyle-audio/jbl-speaker-jbll100mk2-d2c/JBLL100MK2BLK/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "JBLL42MSBLKAS",
+      "market_product_key": "JBLL42MSBLKAS",
+      "business_unit": "HARMAN",
+      "category": "harman-lifestyle-audio",
+      "name": "JBL L42ms 올인원 뮤직 시스템",
+      "url": "https://www.samsung.com/sec/harman-lifestyle-audio/jbl-speaker-l42ms-d2c/JBLL42MSBLKAS/",
       "has_specs": false,
       "has_support": false
     },
@@ -2199,6 +3399,16 @@
       "has_support": false
     },
     {
+      "sku": "JBLLIVEBEAM3BLK",
+      "market_product_key": "JBLLIVEBEAM3BLK",
+      "business_unit": "HARMAN",
+      "category": "harman-lifestyle-audio",
+      "name": "JBL LIVE BEAM 3 프리미엄 노이즈 캔슬링 무선 이어폰",
+      "url": "https://www.samsung.com/sec/harman-lifestyle-audio/jbl-earphone-livebeam3-d2c/JBLLIVEBEAM3BLK/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
       "sku": "JBLLIVEBEAM4BLK",
       "market_product_key": "JBLLIVEBEAM4BLK",
       "business_unit": "HARMAN",
@@ -2225,6 +3435,46 @@
       "category": "harman-lifestyle-audio",
       "name": "JBL LIVE BUDS4 프리미엄 노이즈 캔슬링 무선 이어폰",
       "url": "https://www.samsung.com/sec/harman-lifestyle-audio/jbl-earphone-livebuds4-d2c/JBLLIVEBUDS4BLK/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "JBLPARTYBOX1000AS",
+      "market_product_key": "JBLPARTYBOX1000AS",
+      "business_unit": "HARMAN",
+      "category": "harman-lifestyle-audio",
+      "name": "JBL PARTYBOX 1000 파티 스피커",
+      "url": "https://www.samsung.com/sec/harman-lifestyle-audio/jbl-speaker-party-box-1000AS/JBLPARTYBOX1000AS/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "JBLPARTYBOX520AS1",
+      "market_product_key": "JBLPARTYBOX520AS1",
+      "business_unit": "HARMAN",
+      "category": "harman-lifestyle-audio",
+      "name": "JBL PARTYBOX 520 파티 스피커",
+      "url": "https://www.samsung.com/sec/harman-lifestyle-audio/jbl-speaker-partybox520-d2c/JBLPARTYBOX520AS1/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "JBLPARTYBOX710AS",
+      "market_product_key": "JBLPARTYBOX710AS",
+      "business_unit": "HARMAN",
+      "category": "harman-lifestyle-audio",
+      "name": "JBL PARTYBOX 710 파티 스피커",
+      "url": "https://www.samsung.com/sec/harman-lifestyle-audio/jbl-speaker-party-box-710-d2c/JBLPARTYBOX710AS/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "JBLPARTYBOX710AS1",
+      "market_product_key": "JBLPARTYBOX710AS1",
+      "business_unit": "HARMAN",
+      "category": "harman-lifestyle-audio",
+      "name": "JBL PARTYBOX 710 파티 스피커",
+      "url": "https://www.samsung.com/sec/harman-lifestyle-audio/jbl-speaker-partybox710as1-d2c/JBLPARTYBOX710AS1/",
       "has_specs": false,
       "has_support": false
     },
@@ -2269,6 +3519,16 @@
       "has_support": false
     },
     {
+      "sku": "JBLPBCLUB120AS",
+      "market_product_key": "JBLPBCLUB120AS",
+      "business_unit": "HARMAN",
+      "category": "harman-lifestyle-audio",
+      "name": "JBL PARTYBOX CLUB 120 파티 스피커",
+      "url": "https://www.samsung.com/sec/harman-lifestyle-audio/jbl-speaker-pbclub120-d2c/JBLPBCLUB120AS/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
       "sku": "JBLPBENCORE22MICAS",
       "market_product_key": "JBLPBENCORE22MICAS",
       "business_unit": "HARMAN",
@@ -2279,12 +3539,32 @@
       "has_support": false
     },
     {
+      "sku": "JBLPBENCORE2MICAS",
+      "market_product_key": "JBLPBENCORE2MICAS",
+      "business_unit": "HARMAN",
+      "category": "harman-lifestyle-audio",
+      "name": "JBL PARTYBOX 앙코르 블루투스 스피커",
+      "url": "https://www.samsung.com/sec/harman-lifestyle-audio/jbl-speaker-party-box-encore2-mic-d2c/JBLPBENCORE2MICAS/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
       "sku": "JBLPBENCORE2PL2MAS",
       "market_product_key": "JBLPBENCORE2PL2MAS",
       "business_unit": "HARMAN",
       "category": "harman-lifestyle-audio",
       "name": "JBL PARTYBOX 앙코르2 플러스 파티 스피커",
       "url": "https://www.samsung.com/sec/harman-lifestyle-audio/jbl-partybox-encore2-plus-d2c/JBLPBENCORE2PL2MAS/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "JBLPBENCOREESS2AS",
+      "market_product_key": "JBLPBENCOREESS2AS",
+      "business_unit": "HARMAN",
+      "category": "harman-lifestyle-audio",
+      "name": "JBL PARTYBOX 앙코르 에센셜2 파티스피커",
+      "url": "https://www.samsung.com/sec/harman-lifestyle-audio/jbl-speaker-pbencoreess2-d2c/JBLPBENCOREESS2AS/",
       "has_specs": false,
       "has_support": false
     },
@@ -2305,6 +3585,36 @@
       "category": "harman-lifestyle-audio",
       "name": "JBL PULSE 6 포터블 블루투스 스피커",
       "url": "https://www.samsung.com/sec/harman-lifestyle-audio/jbl-speaker-pulse6-d2c/JBLPULSE6BLK/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "JBLQ350WLBLK",
+      "market_product_key": "JBLQ350WLBLK",
+      "business_unit": "HARMAN",
+      "category": "harman-lifestyle-audio",
+      "name": "JBL QUANTUM 350 무선 게이밍 헤드셋",
+      "url": "https://www.samsung.com/sec/harman-lifestyle-audio/jbl-headphone-quantum350-d2c/JBLQ350WLBLK/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "JBLQ810WLBLK",
+      "market_product_key": "JBLQ810WLBLK",
+      "business_unit": "HARMAN",
+      "category": "harman-lifestyle-audio",
+      "name": "JBL QUANTUM 810 무선 게이밍 헤드셋",
+      "url": "https://www.samsung.com/sec/harman-lifestyle-audio/jbl-headphone-quantum810-d2c/JBLQ810WLBLK/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "JBLQ910WLBLK",
+      "market_product_key": "JBLQ910WLBLK",
+      "business_unit": "HARMAN",
+      "category": "harman-lifestyle-audio",
+      "name": "JBL QUANTUM 910 무선 게이밍 헤드셋",
+      "url": "https://www.samsung.com/sec/harman-lifestyle-audio/jbl-headphone-quantum910-d2c/JBLQ910WLBLK/",
       "has_specs": false,
       "has_support": false
     },
@@ -2369,12 +3679,62 @@
       "has_support": false
     },
     {
+      "sku": "JBLQUANTUM50BLKAS",
+      "market_product_key": "JBLQUANTUM50BLKAS",
+      "business_unit": "HARMAN",
+      "category": "harman-lifestyle-audio",
+      "name": "JBL QUANTUM 50 게이밍 유선 이어폰",
+      "url": "https://www.samsung.com/sec/harman-lifestyle-audio/jbl-earphone-quantum-50-d2c/JBLQUANTUM50BLKAS/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "JBLQUANTUM610BLK",
+      "market_product_key": "JBLQUANTUM610BLK",
+      "business_unit": "HARMAN",
+      "category": "harman-lifestyle-audio",
+      "name": "JBL QUANTUM 610 무선 게이밍 헤드셋",
+      "url": "https://www.samsung.com/sec/harman-lifestyle-audio/jbl-headphone-quantum610-d2c/JBLQUANTUM610BLK/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
       "sku": "JBLSB510MK2BLKAS",
       "market_product_key": "JBLSB510MK2BLKAS",
       "business_unit": "HARMAN",
       "category": "harman-lifestyle-audio",
       "name": "JBL BAR CINEMA SB510MK2 사운드바",
       "url": "https://www.samsung.com/sec/harman-lifestyle-audio/jbl-soundbar-cinema-sb510mk2-d2c/JBLSB510MK2BLKAS/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "JBLSPINNG-A200",
+      "market_product_key": "JBLSPINNG-A200",
+      "business_unit": "HARMAN",
+      "category": "harman-lifestyle-audio",
+      "name": "JBL Spinner + Authentics 200 패키지",
+      "url": "https://www.samsung.com/sec/harman-lifestyle-audio/packge-jblspinng-a200-d2c/JBLSPINNG-A200/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "JBLSPINNG-A300",
+      "market_product_key": "JBLSPINNG-A300",
+      "business_unit": "HARMAN",
+      "category": "harman-lifestyle-audio",
+      "name": "JBL Spinner + Authentics 300 패키지",
+      "url": "https://www.samsung.com/sec/harman-lifestyle-audio/packge-jblspinng-a300-d2c/JBLSPINNG-A300/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "JBLSPINNG-A500",
+      "market_product_key": "JBLSPINNG-A500",
+      "business_unit": "HARMAN",
+      "category": "harman-lifestyle-audio",
+      "name": "JBL Spinner + Authentics 500 패키지",
+      "url": "https://www.samsung.com/sec/harman-lifestyle-audio/packge-jblspinng-a500-d2c/JBLSPINNG-A500/",
       "has_specs": false,
       "has_support": false
     },
@@ -2389,12 +3749,12 @@
       "has_support": false
     },
     {
-      "sku": "JBLT310CBLK",
-      "market_product_key": "JBLT310CBLK",
+      "sku": "JBLT310CWHT",
+      "market_product_key": "JBLT310CWHT",
       "business_unit": "HARMAN",
       "category": "harman-lifestyle-audio",
       "name": "JBL TUNE 310C USB-C 유선 이어폰",
-      "url": "https://www.samsung.com/sec/harman-lifestyle-audio/jbl-headphone-jblt310c-d2c/JBLT310CBLK/",
+      "url": "https://www.samsung.com/sec/harman-lifestyle-audio/jbl-headphone-jblt310c-d2c/JBLT310CWHT/",
       "has_specs": false,
       "has_support": false
     },
@@ -2419,12 +3779,42 @@
       "has_support": false
     },
     {
+      "sku": "JBLT710BTWHT",
+      "market_product_key": "JBLT710BTWHT",
+      "business_unit": "HARMAN",
+      "category": "harman-lifestyle-audio",
+      "name": "JBL TUNE 710BT 무선 오버이어 헤드폰",
+      "url": "https://www.samsung.com/sec/harman-lifestyle-audio/jbl-headphone-tune710bt-d2c/JBLT710BTWHT/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "JBLT720BTBLK",
+      "market_product_key": "JBLT720BTBLK",
+      "business_unit": "HARMAN",
+      "category": "harman-lifestyle-audio",
+      "name": "JBL TUNE 720BT 무선 오버이어 헤드폰",
+      "url": "https://www.samsung.com/sec/harman-lifestyle-audio/jbl-headphone-t720bt-d2c/JBLT720BTBLK/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
       "sku": "JBLT730BTBEG",
       "market_product_key": "JBLT730BTBEG",
       "business_unit": "HARMAN",
       "category": "harman-lifestyle-audio",
       "name": "JBL TUNE 730BT 무선 오버이어 헤드폰",
       "url": "https://www.samsung.com/sec/harman-lifestyle-audio/jbl-headphone-tune730bt-d2c/JBLT730BTBEG/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "JBLT770NCBLK",
+      "market_product_key": "JBLT770NCBLK",
+      "business_unit": "HARMAN",
+      "category": "harman-lifestyle-audio",
+      "name": "JBL TUNE 770NC 무선 오버이어 헤드폰",
+      "url": "https://www.samsung.com/sec/harman-lifestyle-audio/jbl-headphone-t770nc-d2c/JBLT770NCBLK/",
       "has_specs": false,
       "has_support": false
     },
@@ -2479,6 +3869,16 @@
       "has_support": false
     },
     {
+      "sku": "JBLTT350WALEU",
+      "market_product_key": "JBLTT350WALEU",
+      "business_unit": "HARMAN",
+      "category": "harman-lifestyle-audio",
+      "name": "JBL TT350 프리미엄 턴테이블",
+      "url": "https://www.samsung.com/sec/harman-lifestyle-audio/jbl-turntable-tt350-d2c/JBLTT350WALEU/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
       "sku": "JBLTUNER3BLK",
       "market_product_key": "JBLTUNER3BLK",
       "business_unit": "HARMAN",
@@ -2509,12 +3909,62 @@
       "has_support": false
     },
     {
+      "sku": "JBLWIND3S",
+      "market_product_key": "JBLWIND3S",
+      "business_unit": "HARMAN",
+      "category": "harman-lifestyle-audio",
+      "name": "JBL WIND3S 블루투스 스피커",
+      "url": "https://www.samsung.com/sec/harman-lifestyle-audio/jbl-speaker-wind3s-d2c/JBLWIND3S/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "JBLWIRELESSMICAS3",
+      "market_product_key": "JBLWIRELESSMICAS3",
+      "business_unit": "HARMAN",
+      "category": "harman-lifestyle-audio",
+      "name": "JBL 무선 마이크",
+      "url": "https://www.samsung.com/sec/harman-lifestyle-audio/jbl-microphone-wirelessmic-d2c/JBLWIRELESSMICAS3/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "JBLXTREME4BLKAS",
+      "market_product_key": "JBLXTREME4BLKAS",
+      "business_unit": "HARMAN",
+      "category": "harman-lifestyle-audio",
+      "name": "JBL XTREME 4 블루투스 스피커",
+      "url": "https://www.samsung.com/sec/harman-lifestyle-audio/jbl-speaker-xtreme4-d2c/JBLXTREME4BLKAS/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
       "sku": "JBLXTREME5BLKAS",
       "market_product_key": "JBLXTREME5BLKAS",
       "business_unit": "HARMAN",
       "category": "harman-lifestyle-audio",
       "name": "JBL XTREME 5 블루투스 스피커",
       "url": "https://www.samsung.com/sec/harman-lifestyle-audio/jbl-speaker-xtreme5-d2c/JBLXTREME5BLKAS/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "KMR100RH85-93",
+      "market_product_key": "KMR100RH85-93",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "2026 Micro RGB RH85 (252cm)+9.1.4ch 사운드바 Q930H",
+      "url": "https://www.samsung.com/sec/tvs/package-kmr85rh85-93-d2c/KMR100RH85-93/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "KMR100RH8593L7",
+      "market_product_key": "KMR100RH8593L7",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "2026 Micro RGB RH85 (252cm)+2025 The Movingstyle+9.1.4ch 사운드바 Q930H",
+      "url": "https://www.samsung.com/sec/tvs/package-kmr85rh85-93l7-d2c/KMR100RH8593L7/",
       "has_specs": false,
       "has_support": false
     },
@@ -2526,6 +3976,16 @@
       "name": "2026 Micro RGB RH85 (252cm)",
       "url": "https://www.samsung.com/sec/tvs/micro-rgb-rh85-d2c/KMR100RH85FXKR/",
       "has_specs": true,
+      "has_support": false
+    },
+    {
+      "sku": "KMR115MRF95XKR",
+      "market_product_key": "KMR115MRF95XKR",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "2025 MICRO RGB (290cm)",
+      "url": "https://www.samsung.com/sec/tvs/micro-rgb-mrf95-d2c/KMR115MRF95XKR/",
+      "has_specs": false,
       "has_support": false
     },
     {
@@ -2579,52 +4039,42 @@
       "has_support": false
     },
     {
-      "sku": "KQ100QNF80-9P",
-      "market_product_key": "KQ100QNF80-9P",
+      "sku": "KQ100QNF8-Q8",
+      "market_product_key": "KQ100QNF8-Q8",
       "business_unit": "VD",
       "category": "tvs",
-      "name": "2025 Neo QLED QNF80 (252cm)+11.1.4ch 사운드바 Q9PEC",
-      "url": "https://www.samsung.com/sec/tvs/package-kq100qnf80-9p-d2c/KQ100QNF80-9P/",
+      "name": "2025 Neo QLED QNF80 (252cm)+5.1.2ch 사운드바 Q800F",
+      "url": "https://www.samsung.com/sec/tvs/package-kq100qnf8-q8-d2c/KQ100QNF8-Q8/",
       "has_specs": false,
       "has_support": false
     },
     {
-      "sku": "KQ100QNF80-F9",
-      "market_product_key": "KQ100QNF80-F9",
+      "sku": "KQ100QNF80-55Q",
+      "market_product_key": "KQ100QNF80-55Q",
       "business_unit": "VD",
       "category": "tvs",
-      "name": "2025 Neo QLED QNF80 (252cm)+The Freestyle 2세대+9.1.4ch 사운드바 Q930F",
-      "url": "https://www.samsung.com/sec/tvs/package-kq100qnf80-f9-d2c/KQ100QNF80-F9/",
+      "name": "2025 Neo QLED QNF80 (252cm)+무빙스타일 QLED 4K (QF7A) (138cm) 라이트",
+      "url": "https://www.samsung.com/sec/tvs/package-kq100qnf80-55q-d2c/KQ100QNF80-55Q/",
       "has_specs": false,
       "has_support": false
     },
     {
-      "sku": "KQ100QNF80-W1",
-      "market_product_key": "KQ100QNF80-W1",
+      "sku": "KQ100QNH80-93",
+      "market_product_key": "KQ100QNH80-93",
       "business_unit": "VD",
       "category": "tvs",
-      "name": "2025 Neo QLED QNF80 (252cm) 슬림핏 벽걸이형",
-      "url": "https://www.samsung.com/sec/tvs/neo-qled-4k-qnf80-d2c/KQ100QNF80-W1/",
+      "name": "2026 Neo QLED QNH80 (252cm)+9.1.4ch 사운드바 Q930H",
+      "url": "https://www.samsung.com/sec/tvs/package-kq100qnh80-93-d2c/KQ100QNH80-93/",
       "has_specs": false,
       "has_support": false
     },
     {
-      "sku": "KQ115QNF90-VG",
-      "market_product_key": "KQ115QNF90-VG",
+      "sku": "KQ100QNH8093L7",
+      "market_product_key": "KQ100QNH8093L7",
       "business_unit": "VD",
       "category": "tvs",
-      "name": "2025 Neo QLED QNF90 (290cm)+플로어 스탠드",
-      "url": "https://www.samsung.com/sec/tvs/package-kq115qnf90-vg-d2c/KQ115QNF90-VG/",
-      "has_specs": false,
-      "has_support": false
-    },
-    {
-      "sku": "KQ115QNF909F",
-      "market_product_key": "KQ115QNF909F",
-      "business_unit": "VD",
-      "category": "tvs",
-      "name": "2025 Neo QLED QNF90 (290cm)+11.1.4ch 사운드바 Q990F",
-      "url": "https://www.samsung.com/sec/tvs/package-kq98qnf90-9f9-d2c/KQ115QNF909F/",
+      "name": "2026 Neo QLED QNH80 (252cm)+2025 The Movingstyle+9.1.4ch 사운드바 Q930H",
+      "url": "https://www.samsung.com/sec/tvs/package-kq100qnh8093l7-d2c/KQ100QNH8093L7/",
       "has_specs": false,
       "has_support": false
     },
@@ -2639,6 +4089,26 @@
       "has_support": false
     },
     {
+      "sku": "KQ32LSC03-SG",
+      "market_product_key": "KQ32LSC03-SG",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "The Frame (80 cm) 챔퍼 샌드골드 베젤",
+      "url": "https://www.samsung.com/sec/tvs/package-lsc03c-d2c/KQ32LSC03-SG/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "KQ32LSC03-WT",
+      "market_product_key": "KQ32LSC03-WT",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "The Frame (80 cm) 플랫 화이트 베젤",
+      "url": "https://www.samsung.com/sec/tvs/package-lsc03b-d2c/KQ32LSC03-WT/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
       "sku": "KQ42SF9E-N1W",
       "market_product_key": "KQ42SF9E-N1W",
       "business_unit": "VD",
@@ -2649,12 +4119,12 @@
       "has_support": false
     },
     {
-      "sku": "KQ42SF9E-N1W6",
-      "market_product_key": "KQ42SF9E-N1W6",
+      "sku": "KQ42SF9EAEXKR",
+      "market_product_key": "KQ42SF9EAEXKR",
       "business_unit": "VD",
       "category": "tvs",
-      "name": "무빙스타일 OLED (SF9E) (105cm) 라이트+뮤직 프레임 LS60D",
-      "url": "https://www.samsung.com/sec/tvs/package-kq42sf9e-n1w6-d2c/KQ42SF9E-N1W6/",
+      "name": "2025 OLED SF9E (105cm)",
+      "url": "https://www.samsung.com/sec/tvs/oled-sf9e-d2c/KQ42SF9EAEXKR/",
       "has_specs": false,
       "has_support": false
     },
@@ -2689,6 +4159,36 @@
       "has_support": false
     },
     {
+      "sku": "KQ43LSF03-SGNW",
+      "market_product_key": "KQ43LSF03-SGNW",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "2025 무빙스타일 The Frame 챔퍼 샌드골드 베젤 화이트 (108cm)",
+      "url": "https://www.samsung.com/sec/tvs/packge-kq43lsf03-sgnw-d2c/KQ43LSF03-SGNW/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "KQ43LSF03-W1W",
+      "market_product_key": "KQ43LSF03-W1W",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "무빙스타일 The Frame 플랫 화이트 베젤 (108cm) 라이트 (전용 트레이 포함)",
+      "url": "https://www.samsung.com/sec/tvs/package-kq43lsf03-w1w-d2c/KQ43LSF03-W1W/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "KQ43LSF03-WTNW",
+      "market_product_key": "KQ43LSF03-WTNW",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "2025 무빙스타일 The Frame 플랫 화이트 베젤 화이트 (108cm)",
+      "url": "https://www.samsung.com/sec/tvs/packge-kq43lsf03-wtnw-d2c/KQ43LSF03-WTNW/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
       "sku": "KQ43LSF03LWTNW",
       "market_product_key": "KQ43LSF03LWTNW",
       "business_unit": "VD",
@@ -2705,6 +4205,26 @@
       "category": "tvs",
       "name": "2026 The Frame (108cm) 챔퍼 샌드골드 베젤",
       "url": "https://www.samsung.com/sec/tvs/package-lsh03e-sg-d2c/KQ43LSH03E-SG/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "KQ43QD67AFXKR",
+      "market_product_key": "KQ43QD67AFXKR",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "2024 QLED 4K QD67 (108 cm)",
+      "url": "https://www.samsung.com/sec/tvs/qled-qd67afxkr-d2c/KQ43QD67AFXKR/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "KQ43QF7A-N1W",
+      "market_product_key": "KQ43QF7A-N1W",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "무빙스타일 QLED 4K (QF7A) (108cm) 라이트",
+      "url": "https://www.samsung.com/sec/tvs/package-kq43qf7a-n1w-d2c/KQ43QF7A-N1W/",
       "has_specs": false,
       "has_support": false
     },
@@ -2729,12 +4249,32 @@
       "has_support": false
     },
     {
-      "sku": "KQ48SF9E-N1B6",
-      "market_product_key": "KQ48SF9E-N1B6",
+      "sku": "KQ43QNF90-N1W",
+      "market_product_key": "KQ43QNF90-N1W",
       "business_unit": "VD",
       "category": "tvs",
-      "name": "무빙스타일 OLED (SF9E) (120cm) 라이트+뮤직 프레임 LS60D",
-      "url": "https://www.samsung.com/sec/tvs/package-kq48sf9e-n1b6-d2c/KQ48SF9E-N1B6/",
+      "name": "무빙스타일 Neo QLED (QNF90) (108cm) 라이트",
+      "url": "https://www.samsung.com/sec/tvs/package-kq43qnf90-n1w-d2c/KQ43QNF90-N1W/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "KQ48SF90-N1B",
+      "market_product_key": "KQ48SF90-N1B",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "무빙스타일 OLED (SF90) (120cm) 라이트",
+      "url": "https://www.samsung.com/sec/tvs/package-kq48sf90-n1b-d2c/KQ48SF90-N1B/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "KQ48SF9E-N1B",
+      "market_product_key": "KQ48SF9E-N1B",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "무빙스타일 OLED (SF9E) (120cm) 라이트",
+      "url": "https://www.samsung.com/sec/tvs/package-kq48sf9e-n1b-d2c/KQ48SF9E-N1B/",
       "has_specs": false,
       "has_support": false
     },
@@ -2759,12 +4299,52 @@
       "has_support": false
     },
     {
-      "sku": "KQ48SH90-1BL5",
-      "market_product_key": "KQ48SH90-1BL5",
+      "sku": "KQ50LSF03-W1W",
+      "market_product_key": "KQ50LSF03-W1W",
       "business_unit": "VD",
       "category": "tvs",
-      "name": "무빙스타일 OLED (SH90) (120cm) 라이트+뮤직 스튜디오 5 LS50H",
-      "url": "https://www.samsung.com/sec/tvs/package-kq48sh90-1bl5-d2c/KQ48SH90-1BL5/",
+      "name": "무빙스타일 The Frame 플랫 화이트 베젤 (125cm) 라이트 (전용 트레이 포함)",
+      "url": "https://www.samsung.com/sec/tvs/package-kq50lsf03-w1w-d2c/KQ50LSF03-W1W/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "KQ50QF7A-N1W",
+      "market_product_key": "KQ50QF7A-N1W",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "무빙스타일 QLED 4K (QF7A) (125cm) 라이트",
+      "url": "https://www.samsung.com/sec/tvs/package-kq50qf7a-n1w-d2c/KQ50QF7A-N1W/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "KQ50QF8A-N1W",
+      "market_product_key": "KQ50QF8A-N1W",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "무빙스타일 QLED 4K (QF8A) (125cm) 라이트",
+      "url": "https://www.samsung.com/sec/tvs/package-kq50qf8a-n1w-d2c/KQ50QF8A-N1W/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "KQ50QNF80-N1W",
+      "market_product_key": "KQ50QNF80-N1W",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "무빙스타일 Neo QLED (QNF80) (125cm) 라이트",
+      "url": "https://www.samsung.com/sec/tvs/package-kq50qnf80-n1w-d2c/KQ50QNF80-N1W/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "KQ50QNF90-N1W",
+      "market_product_key": "KQ50QNF90-N1W",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "무빙스타일 Neo QLED (QNF90) (125cm) 라이트",
+      "url": "https://www.samsung.com/sec/tvs/package-kq50qnf90-n1w-d2c/KQ50QNF90-N1W/",
       "has_specs": false,
       "has_support": false
     },
@@ -2799,6 +4379,16 @@
       "has_support": false
     },
     {
+      "sku": "KQ55LSF03AFXKR",
+      "market_product_key": "KQ55LSF03AFXKR",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "2025 The Frame (138cm)",
+      "url": "https://www.samsung.com/sec/tvs/the-frame-lsf03-d2c/KQ55LSF03AFXKR/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
       "sku": "KQ55LSH03E-WT",
       "market_product_key": "KQ55LSH03E-WT",
       "business_unit": "VD",
@@ -2819,6 +4409,56 @@
       "has_support": false
     },
     {
+      "sku": "KQ55QF7A-N1W",
+      "market_product_key": "KQ55QF7A-N1W",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "무빙스타일 QLED 4K (QF7A) (138cm) 라이트",
+      "url": "https://www.samsung.com/sec/tvs/package-kq55qf7a-n1w-d2c/KQ55QF7A-N1W/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "KQ55QF8A-N1W",
+      "market_product_key": "KQ55QF8A-N1W",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "무빙스타일 QLED 4K (QF8A) (138cm) 라이트",
+      "url": "https://www.samsung.com/sec/tvs/package-kq55qf8a-n1w-d2c/KQ55QF8A-N1W/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "KQ55QFE1-N1W",
+      "market_product_key": "KQ55QFE1-N1W",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "무빙스타일 QLED 4K (QFE1) (138cm) 라이트",
+      "url": "https://www.samsung.com/sec/tvs/package-kq55qfe1-n1w-d2c/KQ55QFE1-N1W/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "KQ55QFE1-N1W6",
+      "market_product_key": "KQ55QFE1-N1W6",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "무빙스타일 QLED 4K (QFE1) (138cm) 라이트+뮤직 프레임 LS60D",
+      "url": "https://www.samsung.com/sec/tvs/package-kq55qfe1-n1w6-d2c/KQ55QFE1-N1W6/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "KQ55QNF70-N1W",
+      "market_product_key": "KQ55QNF70-N1W",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "무빙스타일 Neo QLED (QNF70) (138cm) 라이트",
+      "url": "https://www.samsung.com/sec/tvs/package-kq55qnf70-n1w-d2c/KQ55QNF70-N1W/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
       "sku": "KQ55QNF70AFXKR",
       "market_product_key": "KQ55QNF70AFXKR",
       "business_unit": "VD",
@@ -2829,12 +4469,12 @@
       "has_support": false
     },
     {
-      "sku": "KQ55QNF80-6D",
-      "market_product_key": "KQ55QNF80-6D",
+      "sku": "KQ55QNF85-N1W",
+      "market_product_key": "KQ55QNF85-N1W",
       "business_unit": "VD",
       "category": "tvs",
-      "name": "2025 Neo QLED QNF80 (138cm)+3.1ch 사운드바 B650D",
-      "url": "https://www.samsung.com/sec/tvs/package-kq85qnf80-65-d2c/KQ55QNF80-6D/",
+      "name": "무빙스타일 Neo QLED (QNF85) (138cm) 라이트",
+      "url": "https://www.samsung.com/sec/tvs/package-kq55qnf85-n1w-d2c/KQ55QNF85-N1W/",
       "has_specs": false,
       "has_support": false
     },
@@ -2849,12 +4489,62 @@
       "has_support": false
     },
     {
-      "sku": "KQ55SF8E-N1B6",
-      "market_product_key": "KQ55SF8E-N1B6",
+      "sku": "KQ55SD90-Q8",
+      "market_product_key": "KQ55SD90-Q8",
       "business_unit": "VD",
       "category": "tvs",
-      "name": "무빙스타일 OLED (SF8E) (138cm) 라이트+뮤직 프레임 LS60D",
-      "url": "https://www.samsung.com/sec/tvs/package-kq55sf8e-n1b6-d2c/KQ55SF8E-N1B6/",
+      "name": "2024 OLED SD90 (138 cm) + JBL QUANTUM 810 무선 게이밍 헤드셋",
+      "url": "https://www.samsung.com/sec/tvs/package-kq55sd90-q8-d2c/KQ55SD90-Q8/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "KQ55SD95AFXKR",
+      "market_product_key": "KQ55SD95AFXKR",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "2024 OLED SD95 (138 cm)",
+      "url": "https://www.samsung.com/sec/tvs/oled-sd95afxkr-d2c/KQ55SD95AFXKR/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "KQ55SF85-N1B",
+      "market_product_key": "KQ55SF85-N1B",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "무빙스타일 OLED (SF85) (138cm) 라이트",
+      "url": "https://www.samsung.com/sec/tvs/package-kq55sf85-n1b-d2c/KQ55SF85-N1B/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "KQ55SF85AEXKR",
+      "market_product_key": "KQ55SF85AEXKR",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "2025 OLED SF85 (138cm)",
+      "url": "https://www.samsung.com/sec/tvs/oled-sf85aex-d2c/KQ55SF85AEXKR/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "KQ55SF8E-N1B",
+      "market_product_key": "KQ55SF8E-N1B",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "무빙스타일 OLED (SF8E) (138cm) 라이트",
+      "url": "https://www.samsung.com/sec/tvs/package-kq55sf8e-n1b-d2c/KQ55SF8E-N1B/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "KQ55SF8E-N2B",
+      "market_product_key": "KQ55SF8E-N2B",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "무빙스타일 OLED (SF8E) (138cm) 스탠다드",
+      "url": "https://www.samsung.com/sec/tvs/package-kq55sf8e-n2b-d2c/KQ55SF8E-N2B/",
       "has_specs": false,
       "has_support": false
     },
@@ -2889,6 +4579,66 @@
       "has_support": false
     },
     {
+      "sku": "KQ65QF8AA-B6",
+      "market_product_key": "KQ65QF8AA-B6",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "2025 QLED 4K QF8A (163cm)+3.1ch 사운드바 B650F",
+      "url": "https://www.samsung.com/sec/tvs/package-kq85qf8aa-b6-d2c/KQ65QF8AA-B6/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "KQ65QF8AAFXKR",
+      "market_product_key": "KQ65QF8AAFXKR",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "2025 QLED 4K QF8A (163cm)",
+      "url": "https://www.samsung.com/sec/tvs/qled-qf8a-d2c/KQ65QF8AAFXKR/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "KQ65QNC700-7D",
+      "market_product_key": "KQ65QNC700-7D",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "2023 Neo QLED 8K QNC700 (163 cm) + 3.1.2 ch 사운드바 Q700D",
+      "url": "https://www.samsung.com/sec/tvs/packge-kq65qnc700-7d-d2c/KQ65QNC700-7D/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "KQ65QNC700FXKR",
+      "market_product_key": "KQ65QNC700FXKR",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "2023 Neo QLED 8K QNC700 (163 cm)",
+      "url": "https://www.samsung.com/sec/tvs/neo-qled-8k-qnc700fxkr-d2c/KQ65QNC700FXKR/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "KQ65QNF75AFXKR",
+      "market_product_key": "KQ65QNF75AFXKR",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "2025 Neo QLED QNF75 (163cm)",
+      "url": "https://www.samsung.com/sec/tvs/neo-qled-4k-qnf75-d2c/KQ65QNF75AFXKR/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "KQ65SD90AFXKR",
+      "market_product_key": "KQ65SD90AFXKR",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "2024 OLED SD90 (163 cm)",
+      "url": "https://www.samsung.com/sec/tvs/oled-sd90afxkr-d2c/KQ65SD90AFXKR/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
       "sku": "KQ65SF8EAEXKR",
       "market_product_key": "KQ65SF8EAEXKR",
       "business_unit": "VD",
@@ -2899,52 +4649,32 @@
       "has_support": false
     },
     {
-      "sku": "KQ65SF90-8F",
-      "market_product_key": "KQ65SF90-8F",
+      "sku": "KQ65SH90-L5",
+      "market_product_key": "KQ65SH90-L5",
       "business_unit": "VD",
       "category": "tvs",
-      "name": "2025 OLED SF90 (163cm)+5.1.2ch 사운드바 Q800F",
-      "url": "https://www.samsung.com/sec/tvs/package-kq65sf90-8f-d2c/KQ65SF90-8F/",
+      "name": "2026 OLED SH90 (163cm)+뮤직 스튜디오 5 LS50H",
+      "url": "https://www.samsung.com/sec/tvs/package-kq65sh90-l5-d2c/KQ65SH90-L5/",
       "has_specs": false,
       "has_support": false
     },
     {
-      "sku": "KQ65SF95-8F",
-      "market_product_key": "KQ65SF95-8F",
+      "sku": "KQ75QD70AFXKR",
+      "market_product_key": "KQ75QD70AFXKR",
       "business_unit": "VD",
       "category": "tvs",
-      "name": "2025 OLED SF95 (163cm)+5.1.2ch 사운드바 Q800F",
-      "url": "https://www.samsung.com/sec/tvs/package-kq65sf95-8f-d2c/KQ65SF95-8F/",
+      "name": "2024 QLED 4K QD70 (189 cm)",
+      "url": "https://www.samsung.com/sec/tvs/qled-qd70afxkr-d2c/KQ75QD70AFXKR/",
       "has_specs": false,
       "has_support": false
     },
     {
-      "sku": "KQ65SF95-9F",
-      "market_product_key": "KQ65SF95-9F",
+      "sku": "KQ75QDE1-B6",
+      "market_product_key": "KQ75QDE1-B6",
       "business_unit": "VD",
       "category": "tvs",
-      "name": "2025 OLED SF95 (163cm)+9.1.4ch 사운드바 Q930F",
-      "url": "https://www.samsung.com/sec/tvs/package-kq83sf95-9f-d2c/KQ65SF95-9F/",
-      "has_specs": false,
-      "has_support": false
-    },
-    {
-      "sku": "KQ65SH93-L5",
-      "market_product_key": "KQ65SH93-L5",
-      "business_unit": "VD",
-      "category": "tvs",
-      "name": "2026 OLED SH93 (163cm)+뮤직 스튜디오 5 LS50H",
-      "url": "https://www.samsung.com/sec/tvs/package-kq65sh93-l5-d2c/KQ65SH93-L5/",
-      "has_specs": false,
-      "has_support": false
-    },
-    {
-      "sku": "KQ65SH95-L5",
-      "market_product_key": "KQ65SH95-L5",
-      "business_unit": "VD",
-      "category": "tvs",
-      "name": "2026 OLED SH95 (163cm)+뮤직 스튜디오 5 LS50H",
-      "url": "https://www.samsung.com/sec/tvs/package-kq65sh95-l5-d2c/KQ65SH95-L5/",
+      "name": "2024 QLED 4K QDE1 (189 cm) + 3.1 ch 사운드바 B650D",
+      "url": "https://www.samsung.com/sec/tvs/packge-kq85qde1-b6-d2c/KQ75QDE1-B6/",
       "has_specs": false,
       "has_support": false
     },
@@ -2959,12 +4689,82 @@
       "has_support": false
     },
     {
+      "sku": "KQ75QF8A-43Q",
+      "market_product_key": "KQ75QF8A-43Q",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "2025 QLED 4K QF8A (189cm) 풀 모션 슬림핏 벽걸이형+무빙스타일 QLED 4K (QF8A) (108cm) 라이트",
+      "url": "https://www.samsung.com/sec/tvs/package-kq85qf8aw-43q-d2c/KQ75QF8A-43Q/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "KQ75QNC700-E7",
+      "market_product_key": "KQ75QNC700-E7",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "2023 Neo QLED 8K QNC700 (189cm)+3.1.2ch 사운드바 Q700D",
+      "url": "https://www.samsung.com/sec/tvs/packge-kq75qnc700-e7-d2c/KQ75QNC700-E7/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "KQ75QNC700EXKR",
+      "market_product_key": "KQ75QNC700EXKR",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "2023 Neo QLED 8K QNC700 (189 cm)",
+      "url": "https://www.samsung.com/sec/tvs/neo-qled-8k-qnc700-d2c/KQ75QNC700EXKR/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "KQ75QND800FXKR",
+      "market_product_key": "KQ75QND800FXKR",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "2024 Neo QLED 8K QND800 (189 cm)",
+      "url": "https://www.samsung.com/sec/tvs/neo-qled-8k-qnd800fxkr-d2c/KQ75QND800FXKR/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "KQ75QND85BFXKR",
+      "market_product_key": "KQ75QND85BFXKR",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "2024 Neo QLED QND85 (189 cm)",
+      "url": "https://www.samsung.com/sec/tvs/neo-qled-4k-qnd85afxkr-d2c/KQ75QND85BFXKR/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "KQ75QND95AFXKR",
+      "market_product_key": "KQ75QND95AFXKR",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "2024 Neo QLED QND95 (189 cm)",
+      "url": "https://www.samsung.com/sec/tvs/neo-qled-4k-qnd95afxkr-d2c/KQ75QND95AFXKR/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
       "sku": "KQ75QNDX1-B7",
       "market_product_key": "KQ75QNDX1-B7",
       "business_unit": "VD",
       "category": "tvs",
       "name": "2024 Neo QLED QNDX1 (189cm)+5.1ch 사운드바 B750D",
       "url": "https://www.samsung.com/sec/tvs/package-kq85qndx1-b7-d2c/KQ75QNDX1-B7/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "KQ75QNDX1AFXKR",
+      "market_product_key": "KQ75QNDX1AFXKR",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "2024 Neo QLED QNDX1 (189 cm)",
+      "url": "https://www.samsung.com/sec/tvs/neo-qled-4k-qndx1afxkr-d2c/KQ75QNDX1AFXKR/",
       "has_specs": false,
       "has_support": false
     },
@@ -2989,22 +4789,12 @@
       "has_support": false
     },
     {
-      "sku": "KQ77SH93-L7",
-      "market_product_key": "KQ77SH93-L7",
+      "sku": "KQ83SD85AEXKR",
+      "market_product_key": "KQ83SD85AEXKR",
       "business_unit": "VD",
       "category": "tvs",
-      "name": "2026 OLED SH93 (195cm)+뮤직 스튜디오 7 LS70H",
-      "url": "https://www.samsung.com/sec/tvs/package-kq77sh93-l7-d2c/KQ77SH93-L7/",
-      "has_specs": false,
-      "has_support": false
-    },
-    {
-      "sku": "KQ77SH95-27L7",
-      "market_product_key": "KQ77SH95-27L7",
-      "business_unit": "VD",
-      "category": "tvs",
-      "name": "2026 OLED SH95 (195cm)+2025 The Movingstyle+뮤직 스튜디오 7 LS70H",
-      "url": "https://www.samsung.com/sec/tvs/package-kq77sh95-27l7-d2c/KQ77SH95-27L7/",
+      "name": "2024 OLED SD85 (209 cm)",
+      "url": "https://www.samsung.com/sec/tvs/oled-sd85afxkr-d2c/KQ83SD85AEXKR/",
       "has_specs": false,
       "has_support": false
     },
@@ -3049,6 +4839,26 @@
       "has_support": false
     },
     {
+      "sku": "KQ83SH93-93",
+      "market_product_key": "KQ83SH93-93",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "2026 OLED SH93 (209cm)+9.1.4ch 사운드바 Q930H",
+      "url": "https://www.samsung.com/sec/tvs/package-kq83sh93-93-d2c/KQ83SH93-93/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "KQ83SH93-93L7",
+      "market_product_key": "KQ83SH93-93L7",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "2026 OLED SH93 (209cm)+2025 The Movingstyle+9.1.4ch 사운드바 Q930H",
+      "url": "https://www.samsung.com/sec/tvs/package-kq83sh93-93l7-d2c/KQ83SH93-93L7/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
       "sku": "KQ83SH93-FS",
       "market_product_key": "KQ83SH93-FS",
       "business_unit": "VD",
@@ -3065,6 +4875,66 @@
       "category": "tvs",
       "name": "2026 OLED SH95 (209cm)",
       "url": "https://www.samsung.com/sec/tvs/oled-sh95-d2c/KQ83SH95AEXKR/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "KQ85LSD03-SG",
+      "market_product_key": "KQ85LSD03-SG",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "2024 The Frame (214 cm) 챔퍼 샌드골드 베젤",
+      "url": "https://www.samsung.com/sec/tvs/package-kq85lsd03-sg-d2c/KQ85LSD03-SG/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "KQ85LSD03-WT",
+      "market_product_key": "KQ85LSD03-WT",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "2024 The Frame (214 cm) 플랫 화이트 베젤",
+      "url": "https://www.samsung.com/sec/tvs/package-kq85lsd03-wt-d2c/KQ85LSD03-WT/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "KQ85LSD03AFXKR",
+      "market_product_key": "KQ85LSD03AFXKR",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "2024 The Frame (214 cm)",
+      "url": "https://www.samsung.com/sec/tvs/the-frame-lsd03afxkr-d2c/KQ85LSD03AFXKR/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "KQ85LSF03-SG",
+      "market_product_key": "KQ85LSF03-SG",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "2025 The Frame Pro (214cm) 챔퍼 샌드골드 베젤",
+      "url": "https://www.samsung.com/sec/tvs/packge-kq85lsf03-sg-d2c/KQ85LSF03-SG/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "KQ85LSF03-WT",
+      "market_product_key": "KQ85LSF03-WT",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "2025 The Frame Pro (214cm) 플랫 화이트 베젤",
+      "url": "https://www.samsung.com/sec/tvs/packge-kq85lsf03-wt-d2c/KQ85LSF03-WT/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "KQ85LSF03WFXKR",
+      "market_product_key": "KQ85LSF03WFXKR",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "2025 The Frame Pro (214cm)",
+      "url": "https://www.samsung.com/sec/tvs/the-frame-lsf03-d2c/KQ85LSF03WFXKR/",
       "has_specs": false,
       "has_support": false
     },
@@ -3089,12 +4959,32 @@
       "has_support": false
     },
     {
-      "sku": "KQ85LSH03WFXKR",
-      "market_product_key": "KQ85LSH03WFXKR",
+      "sku": "KQ85QD65AFXKR",
+      "market_product_key": "KQ85QD65AFXKR",
       "business_unit": "VD",
       "category": "tvs",
-      "name": "2026 The Frame Pro (214cm)",
-      "url": "https://www.samsung.com/sec/tvs/the-frame-pro-lsh03w-d2c/KQ85LSH03WFXKR/",
+      "name": "2024 QLED 4K QD65 (214 cm)",
+      "url": "https://www.samsung.com/sec/tvs/qled-qd65afxkr-d2c/KQ85QD65AFXKR/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "KQ85QD66AFXKR",
+      "market_product_key": "KQ85QD66AFXKR",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "2024 QLED 4K QD66 (214 cm)",
+      "url": "https://www.samsung.com/sec/tvs/qled-qd66afxkr-d2c/KQ85QD66AFXKR/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "KQ85QD80AFXKR",
+      "market_product_key": "KQ85QD80AFXKR",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "2024 QLED 4K QD80 (214 cm)",
+      "url": "https://www.samsung.com/sec/tvs/qled-qd80afxkr-d2c/KQ85QD80AFXKR/",
       "has_specs": false,
       "has_support": false
     },
@@ -3149,22 +5039,42 @@
       "has_support": false
     },
     {
+      "sku": "KQ85QF8A-43A",
+      "market_product_key": "KQ85QF8A-43A",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "2025 QLED 4K QF8A (214cm)+무빙스타일 QLED 4K (QF7A) 화이트 (108cm)",
+      "url": "https://www.samsung.com/sec/tvs/package-kq85qf8a-43a-d2c/KQ85QF8A-43A/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "KQ85QF8A-43Q1",
+      "market_product_key": "KQ85QF8A-43Q1",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "2025 QLED 4K QF8A (214cm)+무빙스타일 QLED 4K (QF7A) (108cm) 라이트",
+      "url": "https://www.samsung.com/sec/tvs/package-kq85qf8a-43q1-d2c/KQ85QF8A-43Q1/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "KQ85QF8A-43U7",
+      "market_product_key": "KQ85QF8A-43U7",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "2025 QLED 4K QF8A (214cm)+2024 Crystal UHD UD7000 (108cm)",
+      "url": "https://www.samsung.com/sec/tvs/package-kq85qf8a-43u7-d2c/KQ85QF8A-43U7/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
       "sku": "KQ85QF8A-55U7",
       "market_product_key": "KQ85QF8A-55U7",
       "business_unit": "VD",
       "category": "tvs",
       "name": "2025 QLED 4K QF8A (214cm)+2024 Crystal UHD UD7000 (138cm)",
       "url": "https://www.samsung.com/sec/tvs/package-kq85qf8a-55u7-d2c/KQ85QF8A-55U7/",
-      "has_specs": false,
-      "has_support": false
-    },
-    {
-      "sku": "KQ85QF8A-F6",
-      "market_product_key": "KQ85QF8A-F6",
-      "business_unit": "VD",
-      "category": "tvs",
-      "name": "2025 QLED 4K QF8A (214cm)+The Freestyle 2세대+3.1ch 사운드바 B650F",
-      "url": "https://www.samsung.com/sec/tvs/package-kq85qf8a-f6-d2c/KQ85QF8A-F6/",
       "has_specs": false,
       "has_support": false
     },
@@ -3179,6 +5089,36 @@
       "has_support": false
     },
     {
+      "sku": "KQ85QFE1-43A",
+      "market_product_key": "KQ85QFE1-43A",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "2025 QLED 4K QFE1 (214cm)+무빙스타일 QLED 4K (QF7A) 화이트 (108cm)",
+      "url": "https://www.samsung.com/sec/tvs/package-kq85qfe1-43a-d2c/KQ85QFE1-43A/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "KQ85QFE1-43Q1",
+      "market_product_key": "KQ85QFE1-43Q1",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "2025 QLED 4K QFE1 (214cm)+무빙스타일 QLED 4K (QF7A) (108cm) 라이트",
+      "url": "https://www.samsung.com/sec/tvs/package-kq85qfe1-43q1-d2c/KQ85QFE1-43Q1/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "KQ85QFE1-B6",
+      "market_product_key": "KQ85QFE1-B6",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "2025 QLED 4K QFE1 (214cm)+3.1ch 사운드바 B650F",
+      "url": "https://www.samsung.com/sec/tvs/package-kq85qfe1-b6-d2c/KQ85QFE1-B6/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
       "sku": "KQ85QFE1-F6",
       "market_product_key": "KQ85QFE1-F6",
       "business_unit": "VD",
@@ -3189,22 +5129,62 @@
       "has_support": false
     },
     {
-      "sku": "KQ85QFE1-WF",
-      "market_product_key": "KQ85QFE1-WF",
+      "sku": "KQ85QND80BFXKR",
+      "market_product_key": "KQ85QND80BFXKR",
       "business_unit": "VD",
       "category": "tvs",
-      "name": "2025 QLED 4K QFE1 (214cm) 풀 모션 슬림핏 벽걸이형+The Freestyle 2세대",
-      "url": "https://www.samsung.com/sec/tvs/package-kq85qfe1-f-d2c/KQ85QFE1-WF/",
+      "name": "2024 Neo QLED QND80 (214 cm)",
+      "url": "https://www.samsung.com/sec/tvs/neo-qled-4k-qnd80bfxkr-d2c/KQ85QND80BFXKR/",
       "has_specs": false,
       "has_support": false
     },
     {
-      "sku": "KQ85QNF70B-F7",
-      "market_product_key": "KQ85QNF70B-F7",
+      "sku": "KQ85QND850FXKR",
+      "market_product_key": "KQ85QND850FXKR",
       "business_unit": "VD",
       "category": "tvs",
-      "name": "2025 Neo QLED QNF70 (214cm)+The Freestyle 2세대+5.1ch 사운드바 B750F",
-      "url": "https://www.samsung.com/sec/tvs/package-kq85qnf70b-f7-d2c/KQ85QNF70B-F7/",
+      "name": "2024 Neo QLED 8K QND850 (214 cm)",
+      "url": "https://www.samsung.com/sec/tvs/neo-qled-8k-qnd850fxkr-d2c/KQ85QND850FXKR/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "KQ85QND86BFXKR",
+      "market_product_key": "KQ85QND86BFXKR",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "2024 Neo QLED QND86 (214 cm)",
+      "url": "https://www.samsung.com/sec/tvs/neo-qled-4k-qnd86bfxkr-d2c/KQ85QND86BFXKR/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "KQ85QND87AFXKR",
+      "market_product_key": "KQ85QND87AFXKR",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "2024 Neo QLED QND87 (214 cm)",
+      "url": "https://www.samsung.com/sec/tvs/neo-qled-4k-qnd87afxkr-d2c/KQ85QND87AFXKR/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "KQ85QND88AFXKR",
+      "market_product_key": "KQ85QND88AFXKR",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "2024 Neo QLED QND88 (214 cm)",
+      "url": "https://www.samsung.com/sec/tvs/neo-qled-4k-qnd88afxkr-d2c/KQ85QND88AFXKR/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "KQ85QND900FXKR",
+      "market_product_key": "KQ85QND900FXKR",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "2024 Neo QLED 8K QND900 (214 cm)",
+      "url": "https://www.samsung.com/sec/tvs/neo-qled-8k-qnd900fxkr-d2c/KQ85QND900FXKR/",
       "has_specs": false,
       "has_support": false
     },
@@ -3219,12 +5199,32 @@
       "has_support": false
     },
     {
-      "sku": "KQ85QNF80-F7",
-      "market_product_key": "KQ85QNF80-F7",
+      "sku": "KQ85QNF80-43Q1",
+      "market_product_key": "KQ85QNF80-43Q1",
       "business_unit": "VD",
       "category": "tvs",
-      "name": "2025 Neo QLED QNF80 (214cm)+The Freestyle 2세대+5.1ch 사운드바 B750F",
-      "url": "https://www.samsung.com/sec/tvs/package-kq85qnf80-f7-d2c/KQ85QNF80-F7/",
+      "name": "2025 Neo QLED QNF80 (214cm)+무빙스타일 QLED 4K (QF7A) (108cm) 라이트",
+      "url": "https://www.samsung.com/sec/tvs/package-kq85qnf80-43q1-d2c/KQ85QNF80-43Q1/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "KQ85QNF80-75",
+      "market_product_key": "KQ85QNF80-75",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "2025 Neo QLED QNF80 (214cm)+5.1ch 사운드바 B750F",
+      "url": "https://www.samsung.com/sec/tvs/package-kq85qnf80-75-d2c/KQ85QNF80-75/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "KQ85QNF80-B6",
+      "market_product_key": "KQ85QNF80-B6",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "2025 Neo QLED QNF80 (214cm)+3.1ch 사운드바 B650F",
+      "url": "https://www.samsung.com/sec/tvs/package-kq85qnf80-b6-d2c/KQ85QNF80-B6/",
       "has_specs": false,
       "has_support": false
     },
@@ -3245,6 +5245,16 @@
       "category": "tvs",
       "name": "2025 Neo QLED QNF85 (214cm)",
       "url": "https://www.samsung.com/sec/tvs/neo-qled-4k-qnf85-d2c/KQ85QNF85AFXKR/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "KQ85QNF85BFXKR",
+      "market_product_key": "KQ85QNF85BFXKR",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "2025 Neo QLED QNF85 (214cm)",
+      "url": "https://www.samsung.com/sec/tvs/neo-qled-4k-qnf85b-d2c/KQ85QNF85BFXKR/",
       "has_specs": false,
       "has_support": false
     },
@@ -3289,32 +5299,12 @@
       "has_support": false
     },
     {
-      "sku": "KQ85QNF900-RF",
-      "market_product_key": "KQ85QNF900-RF",
+      "sku": "KQ85QNF900FXKR",
+      "market_product_key": "KQ85QNF900FXKR",
       "business_unit": "VD",
       "category": "tvs",
-      "name": "2025 Neo QLED 8K QNF900 (214cm) (솔라셀 리모트 포함)+The Freestyle 2세대",
-      "url": "https://www.samsung.com/sec/tvs/package-kq85qnf900-rf-d2c/KQ85QNF900-RF/",
-      "has_specs": false,
-      "has_support": false
-    },
-    {
-      "sku": "KQ85QNF90B1F2E",
-      "market_product_key": "KQ85QNF90B1F2E",
-      "business_unit": "VD",
-      "category": "tvs",
-      "name": "2025 Neo QLED QNF90 (214cm)+2025 OLED SF9E (105cm)+9.1.4ch 사운드바 Q930F",
-      "url": "https://www.samsung.com/sec/tvs/package-kq85qnf90b1f2e-d2c/KQ85QNF90B1F2E/",
-      "has_specs": false,
-      "has_support": false
-    },
-    {
-      "sku": "KQ85QNF90B9F",
-      "market_product_key": "KQ85QNF90B9F",
-      "business_unit": "VD",
-      "category": "tvs",
-      "name": "2025 Neo QLED QNF90 (214cm)+9.1.4ch 사운드바 Q930F",
-      "url": "https://www.samsung.com/sec/tvs/package-kq85qnf90b9f-d2c/KQ85QNF90B9F/",
+      "name": "2025 Neo QLED 8K QNF900 (214cm) (솔라셀 리모트 미포함)",
+      "url": "https://www.samsung.com/sec/tvs/neo-qled-8k-qnf900-d2c/KQ85QNF900FXKR/",
       "has_specs": false,
       "has_support": false
     },
@@ -3389,16 +5379,6 @@
       "has_support": false
     },
     {
-      "sku": "KQ85QNF990-RF",
-      "market_product_key": "KQ85QNF990-RF",
-      "business_unit": "VD",
-      "category": "tvs",
-      "name": "2025 Neo QLED 8K QNF990 (214cm) (솔라셀 리모트 포함)+The Freestyle 2세대",
-      "url": "https://www.samsung.com/sec/tvs/package-kq85qnf990-rf-d2c/KQ85QNF990-RF/",
-      "has_specs": false,
-      "has_support": false
-    },
-    {
       "sku": "KQ85QNF9XAFXKR",
       "market_product_key": "KQ85QNF9XAFXKR",
       "business_unit": "VD",
@@ -3409,12 +5389,32 @@
       "has_support": false
     },
     {
-      "sku": "KQ85QNFE1-F7",
-      "market_product_key": "KQ85QNFE1-F7",
+      "sku": "KQ85QNFE1-43Q1",
+      "market_product_key": "KQ85QNFE1-43Q1",
       "business_unit": "VD",
       "category": "tvs",
-      "name": "2025 Neo QLED QNFE1 (214cm)+The Freestyle 2세대+5.1ch 사운드바 B750F",
-      "url": "https://www.samsung.com/sec/tvs/package-kq85qnfe1-f7-d2c/KQ85QNFE1-F7/",
+      "name": "2025 Neo QLED QNFE1 (214cm)+무빙스타일 QLED 4K (QF7A) (108cm) 라이트",
+      "url": "https://www.samsung.com/sec/tvs/package-kq85qnfe1-43q1-d2c/KQ85QNFE1-43Q1/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "KQ85QNFE1-B6",
+      "market_product_key": "KQ85QNFE1-B6",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "2025 Neo QLED QNFE1 (214cm)+3.1ch 사운드바 B650F",
+      "url": "https://www.samsung.com/sec/tvs/package-kq85qnfe1-b6-d2c/KQ85QNFE1-B6/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "KQ85QNFE1AFXKR",
+      "market_product_key": "KQ85QNFE1AFXKR",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "2025 Neo QLED QNFE1 (214cm)",
+      "url": "https://www.samsung.com/sec/tvs/neo-qled-4k-qnfe1-d2c/KQ85QNFE1AFXKR/",
       "has_specs": false,
       "has_support": false
     },
@@ -3425,16 +5425,6 @@
       "category": "tvs",
       "name": "2026 Neo QLED QNH70 (214cm)+2025 The Movingstyle",
       "url": "https://www.samsung.com/sec/tvs/package-kq85qnh70-27l-d2c/KQ85QNH70-27L/",
-      "has_specs": false,
-      "has_support": false
-    },
-    {
-      "sku": "KQ85QNH70-L5",
-      "market_product_key": "KQ85QNH70-L5",
-      "business_unit": "VD",
-      "category": "tvs",
-      "name": "2026 Neo QLED QNH70 (214cm)+뮤직 스튜디오 5 LS50H",
-      "url": "https://www.samsung.com/sec/tvs/package-kq85qnh70-l5-d2c/KQ85QNH70-L5/",
       "has_specs": false,
       "has_support": false
     },
@@ -3469,32 +5459,22 @@
       "has_support": false
     },
     {
-      "sku": "KQ85QNH80-L7",
-      "market_product_key": "KQ85QNH80-L7",
-      "business_unit": "VD",
-      "category": "tvs",
-      "name": "2026 Neo QLED QNH80 (214cm)+뮤직 스튜디오 7 LS70H",
-      "url": "https://www.samsung.com/sec/tvs/package-kq100qnh80-l7-d2c/KQ85QNH80-L7/",
-      "has_specs": false,
-      "has_support": false
-    },
-    {
-      "sku": "KQ85QNH990FXKR",
-      "market_product_key": "KQ85QNH990FXKR",
-      "business_unit": "VD",
-      "category": "tvs",
-      "name": "2026 Neo QLED 8K QNH990 (214cm)",
-      "url": "https://www.samsung.com/sec/tvs/neo-qled-8k-qnh990-d2c/KQ85QNH990FXKR/",
-      "has_specs": false,
-      "has_support": false
-    },
-    {
       "sku": "KQ98LSH03EFXKR",
       "market_product_key": "KQ98LSH03EFXKR",
       "business_unit": "VD",
       "category": "tvs",
       "name": "2026 The Frame (247cm)",
       "url": "https://www.samsung.com/sec/tvs/the-frame-lsh03-d2c/KQ98LSH03EFXKR/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "KQ98QC88AFXKR",
+      "market_product_key": "KQ98QC88AFXKR",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "2023 QLED 4K QC88 (247 cm)",
+      "url": "https://www.samsung.com/sec/tvs/qled-kq98qc88afxkr-d2c/KQ98QC88AFXKR/",
       "has_specs": false,
       "has_support": false
     },
@@ -3509,12 +5489,12 @@
       "has_support": false
     },
     {
-      "sku": "KQ98QNF90-9F",
-      "market_product_key": "KQ98QNF90-9F",
+      "sku": "KQ98QND90AFXKR",
+      "market_product_key": "KQ98QND90AFXKR",
       "business_unit": "VD",
       "category": "tvs",
-      "name": "2025 Neo QLED QNF90 (247cm)+9.1.4ch 사운드바 Q930F",
-      "url": "https://www.samsung.com/sec/tvs/package-kq98qnf90-9f-d2c/KQ98QNF90-9F/",
+      "name": "2024 Neo QLED QND90 (247 cm)",
+      "url": "https://www.samsung.com/sec/tvs/neo-qled-4k-qnd90afxkr-d2c/KQ98QND90AFXKR/",
       "has_specs": false,
       "has_support": false
     },
@@ -3529,6 +5509,16 @@
       "has_support": false
     },
     {
+      "sku": "KQ98QNF990-99",
+      "market_product_key": "KQ98QNF990-99",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "2025 Neo QLED 8K QNF990 (247cm) (솔라셀 리모트 미포함)+11.1.4ch 사운드바 Q990F",
+      "url": "https://www.samsung.com/sec/tvs/packge-kq98qnf990-99-d2c/KQ98QNF990-99/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
       "sku": "KQ98QNF990-R99",
       "market_product_key": "KQ98QNF990-R99",
       "business_unit": "VD",
@@ -3539,12 +5529,42 @@
       "has_support": false
     },
     {
+      "sku": "KQ98QNF990FXKR",
+      "market_product_key": "KQ98QNF990FXKR",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "2025 Neo QLED 8K QNF990 (247cm) (솔라셀 리모트 미포함)",
+      "url": "https://www.samsung.com/sec/tvs/neo-qled-8k-qnf990-d2c/KQ98QNF990FXKR/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "KU100MH90-93",
+      "market_product_key": "KU100MH90-93",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "2026 Mini LED MH90 (252cm)+9.1.4ch 사운드바 Q930H",
+      "url": "https://www.samsung.com/sec/tvs/package-ku100mh90-93-d2c/KU100MH90-93/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
       "sku": "KU100MH90FXKR",
       "market_product_key": "KU100MH90FXKR",
       "business_unit": "VD",
       "category": "tvs",
       "name": "2026 Mini LED MH90 (252cm)",
       "url": "https://www.samsung.com/sec/tvs/mini-led-mh90-d2c/KU100MH90FXKR/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "KU27LSFM7-E2",
+      "market_product_key": "KU27LSFM7-E2",
+      "business_unit": "HARMAN",
+      "category": "harman-lifestyle-audio",
+      "name": "2025 The Movingstyle+JBL CHARGE ESSENTIAL 2 블루투스 스피커",
+      "url": "https://www.samsung.com/sec/harman-lifestyle-audio/the-movingstyle-lsfm7-d2c/KU27LSFM7-E2/",
       "has_specs": false,
       "has_support": false
     },
@@ -3589,12 +5609,32 @@
       "has_support": false
     },
     {
+      "sku": "KU43UF8500-N1W",
+      "market_product_key": "KU43UF8500-N1W",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "무빙스타일 Crystal UHD (UF8500) (108cm) 라이트",
+      "url": "https://www.samsung.com/sec/tvs/package-ku43uf8500-n1w-d2c/KU43UF8500-N1W/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
       "sku": "KU43UF8500FXKR",
       "market_product_key": "KU43UF8500FXKR",
       "business_unit": "VD",
       "category": "tvs",
       "name": "2025 Crystal UHD UF8500 (108cm)",
       "url": "https://www.samsung.com/sec/tvs/uhd-uf8500-d2c/KU43UF8500FXKR/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "KU43UH8000FXKR",
+      "market_product_key": "KU43UH8000FXKR",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "2026 Crystal UHD UH8000 (108cm)",
+      "url": "https://www.samsung.com/sec/tvs/uhd-uh8000-d2c/KU43UH8000FXKR/",
       "has_specs": false,
       "has_support": false
     },
@@ -3639,6 +5679,16 @@
       "has_support": false
     },
     {
+      "sku": "KU50UF8500-N1W",
+      "market_product_key": "KU50UF8500-N1W",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "무빙스타일 Crystal UHD (UF8500) (125cm) 라이트",
+      "url": "https://www.samsung.com/sec/tvs/package-ku50uf8500-n1w-d2c/KU50UF8500-N1W/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
       "sku": "KU55MH75-1B",
       "market_product_key": "KU55MH75-1B",
       "business_unit": "VD",
@@ -3659,12 +5709,62 @@
       "has_support": false
     },
     {
-      "sku": "KU65UH8000FXKR",
-      "market_product_key": "KU65UH8000FXKR",
+      "sku": "KU55UF8500-N1W",
+      "market_product_key": "KU55UF8500-N1W",
       "business_unit": "VD",
       "category": "tvs",
-      "name": "2026 Crystal UHD UH8000 (163cm)",
-      "url": "https://www.samsung.com/sec/tvs/uhd-uh8000-d2c/KU65UH8000FXKR/",
+      "name": "무빙스타일 Crystal UHD (UF8500) (138cm) 라이트",
+      "url": "https://www.samsung.com/sec/tvs/package-ku55uf8500-n1w-d2c/KU55UF8500-N1W/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "KU65UD8100-45",
+      "market_product_key": "KU65UD8100-45",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "2024 Crystal UHD UD8100 (163 cm) 스탠드형 + 2.1 ch 사운드바 C450",
+      "url": "https://www.samsung.com/sec/tvs/package-ku65ud8100-45-d2c/KU65UD8100-45/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "KU65UD8100FXKR",
+      "market_product_key": "KU65UD8100FXKR",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "2024 Crystal UHD UD8100 (163 cm)",
+      "url": "https://www.samsung.com/sec/tvs/uhd-ud8100fxkr-d2c/KU65UD8100FXKR/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "KU75UD7050FXKR",
+      "market_product_key": "KU75UD7050FXKR",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "2024 Crystal UHD UD7050 (189 cm)",
+      "url": "https://www.samsung.com/sec/tvs/uhd-ku85ud7050fxkr-d2c/KU75UD7050FXKR/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "KU75UDE800FXKR",
+      "market_product_key": "KU75UDE800FXKR",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "2024 Crystal UHD UDE800 (189cm)",
+      "url": "https://www.samsung.com/sec/tvs/uhd-ude800-d2c/KU75UDE800FXKR/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "KU75UF8030FXKR",
+      "market_product_key": "KU75UF8030FXKR",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "2025 Crystal UHD UF8030 (189cm)",
+      "url": "https://www.samsung.com/sec/tvs/uhd-uf8030-d2c/KU75UF8030FXKR/",
       "has_specs": false,
       "has_support": false
     },
@@ -3689,26 +5789,6 @@
       "has_support": false
     },
     {
-      "sku": "KU85MH75-L5",
-      "market_product_key": "KU85MH75-L5",
-      "business_unit": "VD",
-      "category": "tvs",
-      "name": "2026 Mini LED MH75 (214cm)+뮤직 스튜디오 5 LS50H",
-      "url": "https://www.samsung.com/sec/tvs/package-ku85mh75-l5-d2c/KU85MH75-L5/",
-      "has_specs": false,
-      "has_support": false
-    },
-    {
-      "sku": "KU85MH79AFXKR",
-      "market_product_key": "KU85MH79AFXKR",
-      "business_unit": "VD",
-      "category": "tvs",
-      "name": "2026 Mini LED MH79 (214cm)",
-      "url": "https://www.samsung.com/sec/tvs/mini-led-mh79-d2c/KU85MH79AFXKR/",
-      "has_specs": false,
-      "has_support": false
-    },
-    {
       "sku": "KU85MH80-27L",
       "market_product_key": "KU85MH80-27L",
       "business_unit": "VD",
@@ -3729,12 +5809,32 @@
       "has_support": false
     },
     {
-      "sku": "KU85MH80-L7",
-      "market_product_key": "KU85MH80-L7",
+      "sku": "KU85UD7000FXKR",
+      "market_product_key": "KU85UD7000FXKR",
       "business_unit": "VD",
       "category": "tvs",
-      "name": "2026 Mini LED MH80 (214cm)+뮤직 스튜디오 7 LS70H",
-      "url": "https://www.samsung.com/sec/tvs/package-ku85mh80-l7-d2c/KU85MH80-L7/",
+      "name": "2024 Crystal UHD UD7000 (214 cm)",
+      "url": "https://www.samsung.com/sec/tvs/uhd-ud7000fxkr-d2c/KU85UD7000FXKR/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "KU85UD8000FXKR",
+      "market_product_key": "KU85UD8000FXKR",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "2024 Crystal UHD UD8000 (214 cm)",
+      "url": "https://www.samsung.com/sec/tvs/uhd-ud8000fxkr-d2c/KU85UD8000FXKR/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "KU85UD8100-B6",
+      "market_product_key": "KU85UD8100-B6",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "2024 Crystal UHD UD8100 (214cm)+3.1ch 사운드바 B650D",
+      "url": "https://www.samsung.com/sec/tvs/packge-ku85ud8100-b6-d2c/KU85UD8100-B6/",
       "has_specs": false,
       "has_support": false
     },
@@ -3749,12 +5849,82 @@
       "has_support": false
     },
     {
+      "sku": "KU98UD9000-55Q",
+      "market_product_key": "KU98UD9000-55Q",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "2024 Crystal UHD UD9000 (247cm)+무빙스타일 QLED 4K (QF7A) (138cm) 라이트",
+      "url": "https://www.samsung.com/sec/tvs/package-ku98ud9000-55q-d2c/KU98UD9000-55Q/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "KU98UD9000FXKR",
+      "market_product_key": "KU98UD9000FXKR",
+      "business_unit": "VD",
+      "category": "tvs",
+      "name": "2024 Crystal UHD UD9000 (247 cm)",
+      "url": "https://www.samsung.com/sec/tvs/uhd-ud9000fxkr-d2c/KU98UD9000FXKR/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
       "sku": "KU98UH9000FXKR",
       "market_product_key": "KU98UH9000FXKR",
       "business_unit": "VD",
       "category": "tvs",
       "name": "2026 Crystal UHD UH9000 (247cm)",
       "url": "https://www.samsung.com/sec/tvs/uhd-uh9000-d2c/KU98UH9000FXKR/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "LC34G55TWWKXKR",
+      "market_product_key": "LC34G55TWWKXKR",
+      "business_unit": "VD",
+      "category": "monitors",
+      "name": "오디세이 G5 G55T WQHD 165Hz 커브드 (LC34G55T)",
+      "url": "https://www.samsung.com/sec/monitors/gaming-lc34g55twwkxkr-d2c/LC34G55TWWKXKR/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "LH55BEFHLGS1BE",
+      "market_product_key": "LH55BEFHLGS1BE",
+      "business_unit": "VD",
+      "category": "monitors",
+      "name": "무빙스타일 Biz (138.7cm) 라이트",
+      "url": "https://www.samsung.com/sec/monitors/package-lh55befhlgs2be-d2c/LH55BEFHLGS1BE/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "LH55BEFHLGS1WE",
+      "market_product_key": "LH55BEFHLGS1WE",
+      "business_unit": "VD",
+      "category": "monitors",
+      "name": "무빙스타일 Biz (138.7cm) 라이트",
+      "url": "https://www.samsung.com/sec/monitors/package-lh55befhlgs2we-d2c/LH55BEFHLGS1WE/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "LH55BEFHLGS2BE",
+      "market_product_key": "LH55BEFHLGS2BE",
+      "business_unit": "VD",
+      "category": "monitors",
+      "name": "무빙스타일 Biz (138.7cm) 스탠다드",
+      "url": "https://www.samsung.com/sec/monitors/package-lh55befhlgs2be-d2c/LH55BEFHLGS2BE/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "LH55BEFHLGS2WE",
+      "market_product_key": "LH55BEFHLGS2WE",
+      "business_unit": "VD",
+      "category": "monitors",
+      "name": "무빙스타일 Biz (138.7cm) 스탠다드",
+      "url": "https://www.samsung.com/sec/monitors/package-lh55befhlgs2we-d2c/LH55BEFHLGS2WE/",
       "has_specs": false,
       "has_support": false
     },
@@ -3775,6 +5945,16 @@
       "category": "monitors",
       "name": "에센셜 모니터 (LS24D302) FHD 100Hz",
       "url": "https://www.samsung.com/sec/monitors/ls24d302gakxkr-d2c/LS24D302GAKXKR/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "LS24D402GAKXKR",
+      "market_product_key": "LS24D402GAKXKR",
+      "business_unit": "VD",
+      "category": "monitors",
+      "name": "IPS 100Hz 에센셜 모니터 (LS24D402)",
+      "url": "https://www.samsung.com/sec/monitors/ls24d402gakxkr-d2c/LS24D402GAKXKR/",
       "has_specs": false,
       "has_support": false
     },
@@ -3805,6 +5985,16 @@
       "category": "monitors",
       "name": "에센셜 모니터 (LS24F330) 100Hz",
       "url": "https://www.samsung.com/sec/monitors/ls24f330eakxkr-d2c/LS24F330EAKXKR/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "LS24F430UAKXKR",
+      "market_product_key": "LS24F430UAKXKR",
+      "business_unit": "VD",
+      "category": "monitors",
+      "name": "IPS 100Hz 에센셜 모니터 (LS24F430)",
+      "url": "https://www.samsung.com/sec/monitors/ls24f430uakxkr-d2c/LS24F430UAKXKR/",
       "has_specs": false,
       "has_support": false
     },
@@ -3849,6 +6039,16 @@
       "has_support": false
     },
     {
+      "sku": "LS27BG400EKXKR",
+      "market_product_key": "LS27BG400EKXKR",
+      "business_unit": "VD",
+      "category": "monitors",
+      "name": "오디세이 G4 G40B FHD 240Hz (LS27BG400)",
+      "url": "https://www.samsung.com/sec/monitors/gaming-ls25bg400ekxkr-d2c/LS27BG400EKXKR/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
       "sku": "LS27C900PAKXKR",
       "market_product_key": "LS27C900PAKXKR",
       "business_unit": "VD",
@@ -3856,6 +6056,26 @@
       "name": "뷰피니티 S9 S90PC 5K 스마트 (LS27C900)",
       "url": "https://www.samsung.com/sec/monitors/high-resolution-ls27c900pakxkr-d2c/LS27C900PAKXKR/",
       "has_specs": true,
+      "has_support": false
+    },
+    {
+      "sku": "LS27CG510EKXKR",
+      "market_product_key": "LS27CG510EKXKR",
+      "business_unit": "VD",
+      "category": "monitors",
+      "name": "게이밍모니터 오디세이 G51C (68.4 cm)",
+      "url": "https://www.samsung.com/sec/monitors/gaming-ls27cg510ekxkr-dc2/LS27CG510EKXKR/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "LS27CM801UKXKR",
+      "market_product_key": "LS27CM801UKXKR",
+      "business_unit": "VD",
+      "category": "monitors",
+      "name": "2023 스마트모니터 M8 M80C 웜 화이트 (68.4 cm)",
+      "url": "https://www.samsung.com/sec/monitors/smart-ls27cm801ukxkr-d2c/LS27CM801UKXKR/",
+      "has_specs": false,
       "has_support": false
     },
     {
@@ -3879,6 +6099,26 @@
       "has_support": false
     },
     {
+      "sku": "LS27D392GAKXKR",
+      "market_product_key": "LS27D392GAKXKR",
+      "business_unit": "VD",
+      "category": "monitors",
+      "name": "에센셜모니터 S39GD (68.6cm)",
+      "url": "https://www.samsung.com/sec/monitors/ls27d392gakxkr-d2c/LS27D392GAKXKR/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "LS27D394GAKXKR",
+      "market_product_key": "LS27D394GAKXKR",
+      "business_unit": "VD",
+      "category": "monitors",
+      "name": "에센셜 모니터 (LS27DG394) 커브드 100Hz",
+      "url": "https://www.samsung.com/sec/monitors/ls32d394gakxkr-d2c/LS27D394GAKXKR/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
       "sku": "LS27D396GAKXKR",
       "market_product_key": "LS27D396GAKXKR",
       "business_unit": "VD",
@@ -3886,6 +6126,16 @@
       "name": "에센셜 모니터 S3 S39GD FHD 100Hz 커브드 (LS27D396)",
       "url": "https://www.samsung.com/sec/monitors/ls32d394gakxkr-d2c/LS27D396GAKXKR/",
       "has_specs": true,
+      "has_support": false
+    },
+    {
+      "sku": "LS27D402GAKXKR",
+      "market_product_key": "LS27D402GAKXKR",
+      "business_unit": "VD",
+      "category": "monitors",
+      "name": "IPS 100Hz 에센셜 모니터 (LS27D402)",
+      "url": "https://www.samsung.com/sec/monitors/ls27d402gakxkr-d2c/LS27D402GAKXKR/",
+      "has_specs": false,
       "has_support": false
     },
     {
@@ -3899,6 +6149,76 @@
       "has_support": false
     },
     {
+      "sku": "LS27DM502EKXKR",
+      "market_product_key": "LS27DM502EKXKR",
+      "business_unit": "VD",
+      "category": "monitors",
+      "name": "2024 스마트모니터 M5 M50D 블랙 (68.6 cm)",
+      "url": "https://www.samsung.com/sec/monitors/smart-ls32dm503ekxkr-d2c/LS27DM502EKXKR/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "LS27DM503EK-ST",
+      "market_product_key": "LS27DM503EK-ST",
+      "business_unit": "VD",
+      "category": "monitors",
+      "name": "2024 무빙스타일 M5 (M50D) 화이트 (68.6 cm)",
+      "url": "https://www.samsung.com/sec/monitors/package-ls32dm503ek-st-d2c/LS27DM503EK-ST/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "LS27DM503EKXKR",
+      "market_product_key": "LS27DM503EKXKR",
+      "business_unit": "VD",
+      "category": "monitors",
+      "name": "2024 스마트모니터 M5 M50D 화이트 (68.6 cm)",
+      "url": "https://www.samsung.com/sec/monitors/smart-ls32dm503ekxkr-d2c/LS27DM503EKXKR/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "LS27F320GAKXKR",
+      "market_product_key": "LS27F320GAKXKR",
+      "business_unit": "VD",
+      "category": "monitors",
+      "name": "에센셜 모니터 S3 S32GF FHD 120Hz (LS27F320)",
+      "url": "https://www.samsung.com/sec/monitors/ls27f320gakxkr-d2c/LS27F320GAKXKR/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "LS27F322GAKXKR",
+      "market_product_key": "LS27F322GAKXKR",
+      "business_unit": "VD",
+      "category": "monitors",
+      "name": "에센셜 모니터 S3 S32GF FHD 120Hz (LS27F322)",
+      "url": "https://www.samsung.com/sec/monitors/ls27f322gakxkr-d2c/LS27F322GAKXKR/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "LS27F430UAKXKR",
+      "market_product_key": "LS27F430UAKXKR",
+      "business_unit": "VD",
+      "category": "monitors",
+      "name": "IPS 100Hz 에센셜 모니터 (LS27F430)",
+      "url": "https://www.samsung.com/sec/monitors/ls27f430uakxkr-d2c/LS27F430UAKXKR/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "LS27F610EAKXKR",
+      "market_product_key": "LS27F610EAKXKR",
+      "business_unit": "VD",
+      "category": "monitors",
+      "name": "고해상도 뷰피니티 S6(S61F) (68.4cm)",
+      "url": "https://www.samsung.com/sec/monitors/high-resolution-ls27f610eakxkr-d2c/LS27F610EAKXKR/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
       "sku": "LS27FG502SKXKR",
       "market_product_key": "LS27FG502SKXKR",
       "business_unit": "VD",
@@ -3906,6 +6226,16 @@
       "name": "오디세이 OLED G5 G50SF QHD 180Hz (LS27FG502S)",
       "url": "https://www.samsung.com/sec/monitors/gaming-ls27fg502skxkr-d2c/LS27FG502SKXKR/",
       "has_specs": true,
+      "has_support": false
+    },
+    {
+      "sku": "LS27FG530D604U",
+      "market_product_key": "LS27FG530D604U",
+      "business_unit": "VD",
+      "category": "monitors",
+      "name": "오디세이 G53F QHD + 뷰피니티 S60UD QHD 패키지",
+      "url": "https://www.samsung.com/sec/monitors/package-ls27fg530d604u-d2c/LS27FG530D604U/",
+      "has_specs": false,
       "has_support": false
     },
     {
@@ -3945,6 +6275,26 @@
       "category": "monitors",
       "name": "무빙스타일 M5 (68.6cm) 라이트",
       "url": "https://www.samsung.com/sec/monitors/package-ls32dm503e-1we-d2c/LS27FM502E-1BE/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "LS27FM502EKXKR",
+      "market_product_key": "LS27FM502EKXKR",
+      "business_unit": "VD",
+      "category": "monitors",
+      "name": "2025 스마트모니터 M5 M50F FHD 블랙 (LS27FM502)",
+      "url": "https://www.samsung.com/sec/monitors/smart-m50f-d2c/LS27FM502EKXKR/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "LS27FM503EKXKR",
+      "market_product_key": "LS27FM503EKXKR",
+      "business_unit": "VD",
+      "category": "monitors",
+      "name": "2025 스마트모니터 M5 M50F FHD 웜 화이트 (LS27FM503)",
+      "url": "https://www.samsung.com/sec/monitors/smart-m50f-d2c/LS27FM503EKXKR/",
       "has_specs": false,
       "has_support": false
     },
@@ -4089,6 +6439,16 @@
       "has_support": false
     },
     {
+      "sku": "LS27HG802SKXKR",
+      "market_product_key": "LS27HG802SKXKR",
+      "business_unit": "VD",
+      "category": "monitors",
+      "name": "오디세이 OLED G8 G80SH 4K 240Hz (LS27HG802S)",
+      "url": "https://www.samsung.com/sec/monitors/gaming-ls32hg802skxkr-d2c/LS27HG802SKXKR/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
       "sku": "LS27HG806EFXKR",
       "market_product_key": "LS27HG806EFXKR",
       "business_unit": "VD",
@@ -4109,12 +6469,82 @@
       "has_support": false
     },
     {
+      "sku": "LS32BG650EKXKR",
+      "market_product_key": "LS32BG650EKXKR",
+      "business_unit": "VD",
+      "category": "monitors",
+      "name": "오디세이 G6 G65B QHD 240Hz 스마트 (LS32BG650)",
+      "url": "https://www.samsung.com/sec/monitors/gaming-ls32bg650ekxkr-d2c/LS32BG650EKXKR/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "LS32BG654EKXKR",
+      "market_product_key": "LS32BG654EKXKR",
+      "business_unit": "VD",
+      "category": "monitors",
+      "name": "게이밍모니터 오디세이 G65B (80.1 cm)",
+      "url": "https://www.samsung.com/sec/monitors/gaming-ls27bg654ekxkr-d2c/LS32BG654EKXKR/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "LS32BG750NKXKR",
+      "market_product_key": "LS32BG750NKXKR",
+      "business_unit": "VD",
+      "category": "monitors",
+      "name": "게이밍모니터 오디세이 G75NB (80 cm)",
+      "url": "https://www.samsung.com/sec/monitors/gaming-ls32bg750nkxkr-d2c/LS32BG750NKXKR/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
       "sku": "LS32CG554EKXKR",
       "market_product_key": "LS32CG554EKXKR",
       "business_unit": "VD",
       "category": "monitors",
       "name": "오디세이 G5 G55C QHD 165Hz 커브드 (LS32CG554)",
       "url": "https://www.samsung.com/sec/monitors/gaming-ls32cg554ekxkr-d2c/LS32CG554EKXKR/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "LS32CM502EKXKR",
+      "market_product_key": "LS32CM502EKXKR",
+      "business_unit": "VD",
+      "category": "monitors",
+      "name": "2023 스마트모니터 M5 M50C 블랙 (80.1 cm)",
+      "url": "https://www.samsung.com/sec/monitors/smart-ls32cm502ekxkr-d2c/LS32CM502EKXKR/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "LS32CM80BUKXKR",
+      "market_product_key": "LS32CM80BUKXKR",
+      "business_unit": "VD",
+      "category": "monitors",
+      "name": "2023 스마트모니터 M8 M80C 데이라이트 블루 (80 cm)",
+      "url": "https://www.samsung.com/sec/monitors/smart-ls32cm80bukxkr-d2c/LS32CM80BUKXKR/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "LS32D392GAKXKR",
+      "market_product_key": "LS32D392GAKXKR",
+      "business_unit": "VD",
+      "category": "monitors",
+      "name": "에센셜모니터 S39GD (80.1cm)",
+      "url": "https://www.samsung.com/sec/monitors/ls32d392gakxkr-d2c/LS32D392GAKXKR/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "LS32D394GAKXKR",
+      "market_product_key": "LS32D394GAKXKR",
+      "business_unit": "VD",
+      "category": "monitors",
+      "name": "에센셜 모니터 (LS32DG394) 커브드 100Hz",
+      "url": "https://www.samsung.com/sec/monitors/ls32d394gakxkr-d2c/LS32D394GAKXKR/",
       "has_specs": false,
       "has_support": false
     },
@@ -4155,6 +6585,16 @@
       "category": "monitors",
       "name": "뷰피니티 S7 (LS32D706)",
       "url": "https://www.samsung.com/sec/monitors/high-resolution-ls32d706eakxkr-d2c/LS32D706EAKXKR/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "LS32D806UBKXKR",
+      "market_product_key": "LS32D806UBKXKR",
+      "business_unit": "VD",
+      "category": "monitors",
+      "name": "뷰피니티 S8 S80UD 4K USB-C (LS32D806U)",
+      "url": "https://www.samsung.com/sec/monitors/high-resolution-ls32d806ubkxkr-d2c/LS32D806UBKXKR/",
       "has_specs": false,
       "has_support": false
     },
@@ -4229,6 +6669,46 @@
       "has_support": false
     },
     {
+      "sku": "LS32DM703UK-ST",
+      "market_product_key": "LS32DM703UK-ST",
+      "business_unit": "VD",
+      "category": "monitors",
+      "name": "2024 무빙스타일 M7 (M70D) 화이트 (80.0 cm)",
+      "url": "https://www.samsung.com/sec/monitors/package-ls43dm703uk-st-d2c/LS32DM703UK-ST/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "LS32DM803UK-SF",
+      "market_product_key": "LS32DM803UK-SF",
+      "business_unit": "VD",
+      "category": "monitors",
+      "name": "2024 무빙스타일(선반 거치대 포함) M8 (M80D) 웜 화이트 (80.0 cm)",
+      "url": "https://www.samsung.com/sec/monitors/package-ls32dm803uk-sf-d2c/LS32DM803UK-SF/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "LS32DM803UK-ST",
+      "market_product_key": "LS32DM803UK-ST",
+      "business_unit": "VD",
+      "category": "monitors",
+      "name": "2024 무빙스타일 M8 (M80D) 웜 화이트 (80.0 cm)",
+      "url": "https://www.samsung.com/sec/monitors/package-ls32dm803uk-st-d2c/LS32DM803UK-ST/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "LS32DM803UKXKR",
+      "market_product_key": "LS32DM803UKXKR",
+      "business_unit": "VD",
+      "category": "monitors",
+      "name": "2024 스마트모니터 M8 M80D 웜 화이트 (80.0 cm)",
+      "url": "https://www.samsung.com/sec/monitors/smart-ls32dm803ukxkr-d2c/LS32DM803UKXKR/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
       "sku": "LS32FG504EKXKR",
       "market_product_key": "LS32FG504EKXKR",
       "business_unit": "VD",
@@ -4245,6 +6725,16 @@
       "category": "monitors",
       "name": "오디세이 G5 G51F QHD 180Hz (LS32FG510)",
       "url": "https://www.samsung.com/sec/monitors/gaming-ls32fg510ekxkr-d2c/LS32FG510EKXKR/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "LS32FG810SKXKR",
+      "market_product_key": "LS32FG810SKXKR",
+      "business_unit": "VD",
+      "category": "monitors",
+      "name": "오디세이 OLED G8 (G81SF)(80.3cm)",
+      "url": "https://www.samsung.com/sec/monitors/gaming-ls32fg810skxkr-d2c/LS32FG810SKXKR/",
       "has_specs": false,
       "has_support": false
     },
@@ -4409,6 +6899,16 @@
       "has_support": false
     },
     {
+      "sku": "LS32H705EAKXKR",
+      "market_product_key": "LS32H705EAKXKR",
+      "business_unit": "VD",
+      "category": "monitors",
+      "name": "뷰피니티 S7 S70H 4K 웜화이트 (LS32H705)",
+      "url": "https://www.samsung.com/sec/monitors/high-resolution-ls32h705eakxkr-d2c/LS32H705EAKXKR/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
       "sku": "LS32H712EAKXKR",
       "market_product_key": "LS32H712EAKXKR",
       "business_unit": "VD",
@@ -4489,12 +6989,42 @@
       "has_support": false
     },
     {
+      "sku": "LS34C500GAKXKR",
+      "market_product_key": "LS34C500GAKXKR",
+      "business_unit": "VD",
+      "category": "monitors",
+      "name": "고해상도 뷰피니티 S50GC (86.4 cm)",
+      "url": "https://www.samsung.com/sec/monitors/high-resolution-ls34c500gakxkr-d2c/LS34C500GAKXKR/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "LS34C502GAKXKR",
+      "market_product_key": "LS34C502GAKXKR",
+      "business_unit": "VD",
+      "category": "monitors",
+      "name": "뷰피니티 S5 UWQHD 모니터 86.4cm",
+      "url": "https://www.samsung.com/sec/monitors/high-resolution-ls34c502gakxkr-d2c/LS34C502GAKXKR/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
       "sku": "LS34C650TAKXKR",
       "market_product_key": "LS34C650TAKXKR",
       "business_unit": "VD",
       "category": "monitors",
       "name": "뷰피니티 S6 S65TC UWQHD (LS34C650T)",
       "url": "https://www.samsung.com/sec/monitors/high-resolution-ls34c650takxkr-d2c/LS34C650TAKXKR/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "LS34C650UAKXKR",
+      "market_product_key": "LS34C650UAKXKR",
+      "business_unit": "VD",
+      "category": "monitors",
+      "name": "고해상도 뷰피니티 S65UC (86.4 cm)",
+      "url": "https://www.samsung.com/sec/monitors/high-resolution-ls34c650uakxkr-d2c/LS34C650UAKXKR/",
       "has_specs": false,
       "has_support": false
     },
@@ -4609,12 +7139,62 @@
       "has_support": false
     },
     {
+      "sku": "LS43BM703UKXKR",
+      "market_product_key": "LS43BM703UKXKR",
+      "business_unit": "VD",
+      "category": "monitors",
+      "name": "스마트모니터 M7(M70B) 화이트 (107.9 cm)",
+      "url": "https://www.samsung.com/sec/monitors/smart-ls43bm703ukxkr-d2c/LS43BM703UKXKR/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "LS43CG700NKXKR",
+      "market_product_key": "LS43CG700NKXKR",
+      "business_unit": "VD",
+      "category": "monitors",
+      "name": "게이밍모니터 오디세이 G70NC (107.9 cm)",
+      "url": "https://www.samsung.com/sec/monitors/gaming-ls43cg700nkxkr-d2c/LS43CG700NKXKR/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
       "sku": "LS43CG702NKXKR",
       "market_product_key": "LS43CG702NKXKR",
       "business_unit": "VD",
       "category": "monitors",
       "name": "오디세이 Neo G7 G70NC 4K 144Hz 스마트 (LS43CG702)",
       "url": "https://www.samsung.com/sec/monitors/gaming-ls43cg702nkxkr-d2c/LS43CG702NKXKR/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "LS43DM1E3UK-ST",
+      "market_product_key": "LS43DM1E3UK-ST",
+      "business_unit": "VD",
+      "category": "monitors",
+      "name": "2024 무빙스타일 M1 (107.9 cm)",
+      "url": "https://www.samsung.com/sec/monitors/package-ls43dm1e3uk-st-d2c1/LS43DM1E3UK-ST/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "LS43DM703UK-ST",
+      "market_product_key": "LS43DM703UK-ST",
+      "business_unit": "VD",
+      "category": "monitors",
+      "name": "2024 무빙스타일 M7 (M70D) 화이트 (107.9 cm)",
+      "url": "https://www.samsung.com/sec/monitors/package-ls43dm703uk-st-d2c/LS43DM703UK-ST/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "LS43DM703UKXKR",
+      "market_product_key": "LS43DM703UKXKR",
+      "business_unit": "VD",
+      "category": "monitors",
+      "name": "2024 스마트모니터 M7 M70D 화이트 (107.9 cm)",
+      "url": "https://www.samsung.com/sec/monitors/smart-ls43dm703ukxkr-d2c/LS43DM703UKXKR/",
       "has_specs": false,
       "has_support": false
     },
@@ -4745,6 +7325,16 @@
       "category": "monitors",
       "name": "오디세이 Neo G9 G95NC DUHD (LS57CG950)",
       "url": "https://www.samsung.com/sec/monitors/gaming-ls57cg950nkxkr-d2c/LS57CG950NKXKR/",
+      "has_specs": false,
+      "has_support": false
+    },
+    {
+      "sku": "LU32J592UQKXKR",
+      "market_product_key": "LU32J592UQKXKR",
+      "business_unit": "VD",
+      "category": "monitors",
+      "name": "고해상도 UHD (UJ590) (80.1 cm)",
+      "url": "https://www.samsung.com/sec/monitors/uhd-monitor-u32j592uqk-d2c/LU32J592UQKXKR/",
       "has_specs": false,
       "has_support": false
     },
@@ -5039,96 +7629,6 @@
       "has_support": false
     },
     {
-      "sku": "RB33R8798SR",
-      "market_product_key": "RB33R8798SR",
-      "business_unit": "DA",
-      "category": "refrigerators",
-      "name": "냉장고 343L",
-      "url": "https://www.samsung.com/sec/refrigerators/bottom-mount-freezer-rb33r8798sr-d2c/RB33R8798SR/",
-      "has_specs": false,
-      "has_support": false
-    },
-    {
-      "sku": "RF60DB9A62APG",
-      "market_product_key": "RF60DB9A62APG",
-      "business_unit": "DA",
-      "category": "refrigerators",
-      "name": "Infinite AI 정수기 냉장고 4도어 키친핏 585L (오토 아이스/위스키볼)",
-      "url": "https://www.samsung.com/sec/refrigerators/french-door-rf60db9a62apg-d2c/RF60DB9A62APG/",
-      "has_specs": false,
-      "has_support": false
-    },
-    {
-      "sku": "RF84R9203S8",
-      "market_product_key": "RF84R9203S8",
-      "business_unit": "DA",
-      "category": "refrigerators",
-      "name": "T9000 2.0 푸드쇼케이스 848L",
-      "url": "https://www.samsung.com/sec/refrigerators/french-door-rf84r9203s8-d2c/RF84R9203S8/",
-      "has_specs": false,
-      "has_support": false
-    },
-    {
-      "sku": "RF85A95E1APN",
-      "market_product_key": "RF85A95E1APN",
-      "business_unit": "DA",
-      "category": "refrigerators",
-      "name": "Bespoke AI 패밀리허브 4도어 838L (빅아이스/큐브)",
-      "url": "https://www.samsung.com/sec/refrigerators/french-door-rf85a95e1apw-d2c/RF85A95E1APN/",
-      "has_specs": false,
-      "has_support": false
-    },
-    {
-      "sku": "RF85DB90F1AP",
-      "market_product_key": "RF85DB90F1AP",
-      "business_unit": "DA",
-      "category": "refrigerators",
-      "name": "Bespoke AI 냉장고 4도어 874L (UV탈취)",
-      "url": "https://www.samsung.com/sec/refrigerators/french-door-rf85db90f1ap-d2c/RF85DB90F1AP/",
-      "has_specs": false,
-      "has_support": false
-    },
-    {
-      "sku": "RF85DB91F1AP",
-      "market_product_key": "RF85DB91F1AP",
-      "business_unit": "DA",
-      "category": "refrigerators",
-      "name": "Bespoke AI 냉장고 4도어 869L (UV탈취)",
-      "url": "https://www.samsung.com/sec/refrigerators/french-door-rf85db91f1ap-d2c/RF85DB91F1AP/",
-      "has_specs": false,
-      "has_support": false
-    },
-    {
-      "sku": "RF90DG90124E",
-      "market_product_key": "RF90DG90124E",
-      "business_unit": "DA",
-      "category": "refrigerators",
-      "name": "Bespoke AI 냉장고 4도어 905L",
-      "url": "https://www.samsung.com/sec/refrigerators/french-door-rf90dg90124e-d2c/RF90DG90124E/",
-      "has_specs": false,
-      "has_support": false
-    },
-    {
-      "sku": "RF91DB90LEW6",
-      "market_product_key": "RF91DB90LEW6",
-      "business_unit": "DA",
-      "category": "refrigerators",
-      "name": "Bespoke AI 하이브리드 4도어 900L (에너지 1등급 최저기준 대비 -30%)",
-      "url": "https://www.samsung.com/sec/refrigerators/french-door-rf91db90le01-d2c/RF91DB90LEW6/",
-      "has_specs": false,
-      "has_support": false
-    },
-    {
-      "sku": "RF91DB98J1AP",
-      "market_product_key": "RF91DB98J1AP",
-      "business_unit": "DA",
-      "category": "refrigerators",
-      "name": "Bespoke AI 하이브리드 4도어 868L (빅아이스/위스키볼)",
-      "url": "https://www.samsung.com/sec/refrigerators/french-door-rf91db98j1ap-d2c/RF91DB98J1AP/",
-      "has_specs": false,
-      "has_support": false
-    },
-    {
       "sku": "RM70F33B1AA",
       "market_product_key": "RM70F33B1AA",
       "business_unit": "DA",
@@ -5189,16 +7689,6 @@
       "has_support": false
     },
     {
-      "sku": "RM70F63R27955A",
-      "market_product_key": "RM70F63R27955A",
-      "business_unit": "DA",
-      "category": "refrigerators",
-      "name": "Bespoke AI 냉장고 4도어 키친핏 Max+냉동고 1도어 키친핏 640/347L",
-      "url": "https://www.samsung.com/sec/refrigerators/package-rm70f63r27955a-d2c/RM70F63R27955A/",
-      "has_specs": false,
-      "has_support": false
-    },
-    {
       "sku": "RM70F63R2A",
       "market_product_key": "RM70F63R2A",
       "business_unit": "DA",
@@ -5255,16 +7745,6 @@
       "category": "refrigerators",
       "name": "Bespoke AI 하이브리드 4도어 키친핏 Max 623L (빅아이스/큐브)",
       "url": "https://www.samsung.com/sec/refrigerators/french-door-rm70f64q1a-d2c/RM70F64Q1A/",
-      "has_specs": false,
-      "has_support": false
-    },
-    {
-      "sku": "RM70F64R17955A",
-      "market_product_key": "RM70F64R17955A",
-      "business_unit": "DA",
-      "category": "refrigerators",
-      "name": "Bespoke AI 하이브리드 냉장고 4도어 키친핏Max+냉동고 1도어 키친핏 637/347L",
-      "url": "https://www.samsung.com/sec/refrigerators/package-rm70f64r17955a-d2c/RM70F64R17955A/",
       "has_specs": false,
       "has_support": false
     },
@@ -5339,36 +7819,6 @@
       "has_support": false
     },
     {
-      "sku": "RM70F91RM7955A",
-      "market_product_key": "RM70F91RM7955A",
-      "business_unit": "DA",
-      "category": "refrigerators",
-      "name": "Bespoke AI 하이브리드 냉장고 4도어+냉동고 1도어 키친핏 901/347L",
-      "url": "https://www.samsung.com/sec/refrigerators/package-rm70f91rm7955a-d2c/RM70F91RM7955A/",
-      "has_specs": false,
-      "has_support": false
-    },
-    {
-      "sku": "RM70F91RM94U1A",
-      "market_product_key": "RM70F91RM94U1A",
-      "business_unit": "DA",
-      "category": "refrigerators",
-      "name": "Bespoke AI 하이브리드+김치플러스 4도어 901/583L",
-      "url": "https://www.samsung.com/sec/refrigerators/package-rm70f91rm94u1a-d2c/RM70F91RM94U1A/",
-      "has_specs": false,
-      "has_support": false
-    },
-    {
-      "sku": "RM70F91RMA",
-      "market_product_key": "RM70F91RMA",
-      "business_unit": "DA",
-      "category": "refrigerators",
-      "name": "Bespoke AI 하이브리드 4도어 901L (에너지 1등급 최저기준 대비 -30%, UV탈취)",
-      "url": "https://www.samsung.com/sec/refrigerators/french-door-rm70f91rma-d2c/RM70F91RMA/",
-      "has_specs": false,
-      "has_support": false
-    },
-    {
       "sku": "RM70H6342AA",
       "market_product_key": "RM70H6342AA",
       "business_unit": "DA",
@@ -5435,16 +7885,6 @@
       "category": "refrigerators",
       "name": "Bespoke AI 하이브리드 4도어 키친핏 Max+Bespoke 김치플러스 3도어 키친핏 611/313L",
       "url": "https://www.samsung.com/sec/refrigerators/package-rm80f6433aa-d2c/RM80F6433AA/",
-      "has_specs": false,
-      "has_support": false
-    },
-    {
-      "sku": "RM80F6442AA",
-      "market_product_key": "RM80F6442AA",
-      "business_unit": "DA",
-      "category": "refrigerators",
-      "name": "Bespoke AI 하이브리드+김치플러스 4도어 키친핏 Max 611/418L",
-      "url": "https://www.samsung.com/sec/refrigerators/package-rm80f6442aa-d2c/RM80F6442AA/",
       "has_specs": false,
       "has_support": false
     },
@@ -5519,16 +7959,6 @@
       "has_support": false
     },
     {
-      "sku": "RM80F91K17955X",
-      "market_product_key": "RM80F91K17955X",
-      "business_unit": "DA",
-      "category": "refrigerators",
-      "name": "Bespoke AI 하이브리드 냉장고 4도어+냉동고 1도어 키친핏 889/347L",
-      "url": "https://www.samsung.com/sec/refrigerators/package-rm80f91k17955x-d2c/RM80F91K17955X/",
-      "has_specs": false,
-      "has_support": false
-    },
-    {
       "sku": "RM80F91K1XJ",
       "market_product_key": "RM80F91K1XJ",
       "business_unit": "DA",
@@ -5575,16 +8005,6 @@
       "category": "refrigerators",
       "name": "Bespoke AI 하이브리드 4도어 키친핏 Max+Bespoke 김치플러스 3도어 키친핏 609/313L",
       "url": "https://www.samsung.com/sec/refrigerators/package-rm80h647411a-d2c/RM80H647411A/",
-      "has_specs": false,
-      "has_support": false
-    },
-    {
-      "sku": "RM80H647441A",
-      "market_product_key": "RM80H647441A",
-      "business_unit": "DA",
-      "category": "refrigerators",
-      "name": "Bespoke AI 하이브리드 4도어 키친핏 Max+Bespoke 김치플러스 3도어 키친핏 609/313L",
-      "url": "https://www.samsung.com/sec/refrigerators/package-rm80h647441a-d2c/RM80H647441A/",
       "has_specs": false,
       "has_support": false
     },
@@ -5669,16 +8089,6 @@
       "has_support": false
     },
     {
-      "sku": "RM90R294U1ZDRQ",
-      "market_product_key": "RM90R294U1ZDRQ",
-      "business_unit": "DA",
-      "category": "refrigerators",
-      "name": "Bespoke AI 냉장고+김치플러스 4도어 905/583L",
-      "url": "https://www.samsung.com/sec/refrigerators/package-rm90r294u1zdrq-d2c/RM90R294U1ZDRQ/",
-      "has_specs": false,
-      "has_support": false
-    },
-    {
       "sku": "RR09BG014WW",
       "market_product_key": "RR09BG014WW",
       "business_unit": "DA",
@@ -5699,52 +8109,12 @@
       "has_support": false
     },
     {
-      "sku": "RR40B9971APK",
-      "market_product_key": "RR40B9971APK",
-      "business_unit": "DA",
-      "category": "refrigerators",
-      "name": "Infinite Line 냉장고 1도어 키친핏 396L (좌열림, 냉장전용)",
-      "url": "https://www.samsung.com/sec/refrigerators/one-door-rr40b9971apk-d2c/RR40B9971APK/",
-      "has_specs": false,
-      "has_support": false
-    },
-    {
-      "sku": "RR40C7895AP",
-      "market_product_key": "RR40C7895AP",
-      "business_unit": "DA",
-      "category": "refrigerators",
-      "name": "Bespoke AI 냉장고 1도어 키친핏 408L (우열림, 냉장전용)",
-      "url": "https://www.samsung.com/sec/refrigerators/one-door-rr40c7895ap-d2c/RR40C7895AP/",
-      "has_specs": false,
-      "has_support": false
-    },
-    {
-      "sku": "RR40C78RZRQ79A",
-      "market_product_key": "RR40C78RZRQ79A",
-      "business_unit": "DA",
-      "category": "refrigerators",
-      "name": "Bespoke AI 냉장고+냉동고+김치플러스 1도어 키친핏 409/347/347L",
-      "url": "https://www.samsung.com/sec/refrigerators/package-rr40c78rzrq79a-d2c/RR40C78RZRQ79A/",
-      "has_specs": false,
-      "has_support": false
-    },
-    {
       "sku": "RR40C79057801",
       "market_product_key": "RR40C79057801",
       "business_unit": "DA",
       "category": "refrigerators",
       "name": "Bespoke AI 냉동고+냉장고+김치플러스 1도어 키친핏 347/409/348L",
       "url": "https://www.samsung.com/sec/refrigerators/package-rr40c79057801-d2c/RR40C79057801/",
-      "has_specs": false,
-      "has_support": false
-    },
-    {
-      "sku": "RR40C79057915A",
-      "market_product_key": "RR40C79057915A",
-      "business_unit": "DA",
-      "category": "refrigerators",
-      "name": "Bespoke AI 냉장고+김치플러스 1도어 키친핏 409/348L",
-      "url": "https://www.samsung.com/sec/refrigerators/package-rr40c79057915a-d2c/RR40C79057915A/",
       "has_specs": false,
       "has_support": false
     },
@@ -5919,26 +8289,6 @@
       "has_support": false
     },
     {
-      "sku": "RS80F64J3F01",
-      "market_product_key": "RS80F64J3F01",
-      "business_unit": "DA",
-      "category": "refrigerators",
-      "name": "양문형 냉장고 623L+교체형 정수필터 2개",
-      "url": "https://www.samsung.com/sec/refrigerators/package-rs80f64j3f01-d2c/RS80F64J3F01/",
-      "has_specs": false,
-      "has_support": false
-    },
-    {
-      "sku": "RS82M6000S8",
-      "market_product_key": "RS82M6000S8",
-      "business_unit": "DA",
-      "category": "refrigerators",
-      "name": "양문형 냉장고 815 L",
-      "url": "https://www.samsung.com/sec/refrigerators/side-by-side-rs82m6000s8-d2c/RS82M6000S8/",
-      "has_specs": false,
-      "has_support": false
-    },
-    {
       "sku": "RS84DB5002CW",
       "market_product_key": "RS84DB5002CW",
       "business_unit": "DA",
@@ -6029,32 +8379,12 @@
       "has_support": false
     },
     {
-      "sku": "RT25BAR41WW",
-      "market_product_key": "RT25BAR41WW",
-      "business_unit": "DA",
-      "category": "refrigerators",
-      "name": "냉장고 255L",
-      "url": "https://www.samsung.com/sec/refrigerators/top-freezer-rt25bar41ww-d2c/RT25BAR41WW/",
-      "has_specs": false,
-      "has_support": false
-    },
-    {
       "sku": "RT25DARAHS9",
       "market_product_key": "RT25DARAHS9",
       "business_unit": "DA",
       "category": "refrigerators",
       "name": "냉장고 255L",
       "url": "https://www.samsung.com/sec/refrigerators/top-mount-freezer-rt25darahs9-d2c/RT25DARAHS9/",
-      "has_specs": false,
-      "has_support": false
-    },
-    {
-      "sku": "RT25FARA2S9",
-      "market_product_key": "RT25FARA2S9",
-      "business_unit": "DA",
-      "category": "refrigerators",
-      "name": "냉장고 255L",
-      "url": "https://www.samsung.com/sec/refrigerators/top-mount-freezer-rt25fara2s9-d2c/RT25FARA2S9/",
       "has_specs": false,
       "has_support": false
     },
@@ -6115,16 +8445,6 @@
       "category": "refrigerators",
       "name": "냉장고 615L",
       "url": "https://www.samsung.com/sec/refrigerators/top-mount-freezer-rt62a7049s9-n/RT62A7049S9/",
-      "has_specs": false,
-      "has_support": false
-    },
-    {
-      "sku": "RW33C99B1TFG",
-      "market_product_key": "RW33C99B1TFG",
-      "business_unit": "DA",
-      "category": "refrigerators",
-      "name": "Infinite Line 와인냉장고 1도어 키친핏 101병 (좌열림)",
-      "url": "https://www.samsung.com/sec/refrigerators/one-door-rw33c99b1tfg-d2c/RW33C99B1TFG/",
       "has_specs": false,
       "has_support": false
     },
@@ -6235,16 +8555,6 @@
       "category": "refrigerators",
       "name": "Infinite AI 냉동고 1도어 키친핏 347L (우열림, 냉동전용)",
       "url": "https://www.samsung.com/sec/refrigerators/one-door-rz34c8865apg-d2c/RZ34C8865APG/",
-      "has_specs": false,
-      "has_support": false
-    },
-    {
-      "sku": "RZ38B9871APG",
-      "market_product_key": "RZ38B9871APG",
-      "business_unit": "DA",
-      "category": "refrigerators",
-      "name": "Infinite Line 냉동고 1도어 키친핏 404L (우열림, 냉동전용)",
-      "url": "https://www.samsung.com/sec/refrigerators/one-door-rz38b9871apg-d2c/RZ38B9871APG/",
       "has_specs": false,
       "has_support": false
     },
@@ -8489,16 +10799,6 @@
       "has_support": false
     },
     {
-      "sku": "WD90F25AHSN",
-      "market_product_key": "WD90F25AHSN",
-      "business_unit": "DA",
-      "category": "laundry",
-      "name": "Bespoke AI 콤보 25/18kg (177.8mm LCD)+수납함",
-      "url": "https://www.samsung.com/sec/laundry/combo-wd90f25ahsn-d2c/WD90F25AHSN/",
-      "has_specs": false,
-      "has_support": false
-    },
-    {
       "sku": "WD90F25AHY",
       "market_product_key": "WD90F25AHY",
       "business_unit": "DA",
@@ -8749,42 +11049,12 @@
       "has_support": false
     },
     {
-      "sku": "WF2420CBEH18T",
-      "market_product_key": "WF2420CBEH18T",
-      "business_unit": "DA",
-      "category": "laundry",
-      "name": "Bespoke AI 원바디 24/20kg+에어드레서 일반용량 3~5벌+아로마시트",
-      "url": "https://www.samsung.com/sec/laundry/package-wf2420cbeh18t-d2c/WF2420CBEH18T/",
-      "has_specs": false,
-      "has_support": false
-    },
-    {
       "sku": "WF2420HCWWC",
       "market_product_key": "WF2420HCWWC",
       "business_unit": "DA",
       "category": "laundry",
       "name": "Bespoke AI 원바디 24/20kg",
       "url": "https://www.samsung.com/sec/laundry/onebody-wf2420hceec-d2c/WF2420HCWWC/",
-      "has_specs": false,
-      "has_support": false
-    },
-    {
-      "sku": "WF2422HDEEH",
-      "market_product_key": "WF2422HDEEH",
-      "business_unit": "DA",
-      "category": "laundry",
-      "name": "Bespoke AI 원바디 24/22kg",
-      "url": "https://www.samsung.com/sec/laundry/onebody-wf2422hdeeh-d2c/WF2422HDEEH/",
-      "has_specs": false,
-      "has_support": false
-    },
-    {
-      "sku": "WF2422HDEHF24E",
-      "market_product_key": "WF2422HDEHF24E",
-      "business_unit": "DA",
-      "category": "laundry",
-      "name": "Bespoke AI 원바디 24/22kg+Bespoke 에어드레서 대용량 5~9벌+아로마시트",
-      "url": "https://www.samsung.com/sec/laundry/package-wf2422hdehf24e-d2c/WF2422HDEHF24E/",
       "has_specs": false,
       "has_support": false
     },

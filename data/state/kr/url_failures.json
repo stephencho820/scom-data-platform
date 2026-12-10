@@ -515,39 +515,39 @@
     "last_failed_at": "2026-12-09T02:41:01.843Z"
   },
   "https://www.samsung.com/sec/support/model/AF70F17D14G1T": {
-    "failure_count": 6,
-    "retry_after": "2026-12-09T13:42:01.881Z",
-    "last_failed_at": "2026-12-08T05:42:01.881Z"
+    "failure_count": 7,
+    "retry_after": "2026-12-12T22:54:45.642Z",
+    "last_failed_at": "2026-12-10T06:54:45.642Z"
   },
   "https://www.samsung.com/sec/support/model/AF70F17D14L1T": {
-    "failure_count": 6,
-    "retry_after": "2026-12-09T13:42:01.881Z",
-    "last_failed_at": "2026-12-08T05:42:01.881Z"
+    "failure_count": 7,
+    "retry_after": "2026-12-12T22:54:45.642Z",
+    "last_failed_at": "2026-12-10T06:54:45.642Z"
   },
   "https://www.samsung.com/sec/support/model/AF70F17D14W1T": {
-    "failure_count": 6,
-    "retry_after": "2026-12-09T13:42:01.881Z",
-    "last_failed_at": "2026-12-08T05:42:01.881Z"
+    "failure_count": 7,
+    "retry_after": "2026-12-12T22:54:45.642Z",
+    "last_failed_at": "2026-12-10T06:54:45.642Z"
   },
   "https://www.samsung.com/sec/support/model/AF70F19D14B1T": {
-    "failure_count": 6,
-    "retry_after": "2026-12-09T13:42:01.881Z",
-    "last_failed_at": "2026-12-08T05:42:01.881Z"
+    "failure_count": 7,
+    "retry_after": "2026-12-12T22:54:45.642Z",
+    "last_failed_at": "2026-12-10T06:54:45.642Z"
   },
   "https://www.samsung.com/sec/support/model/AF70F19D14G1T": {
-    "failure_count": 6,
-    "retry_after": "2026-12-09T13:42:01.881Z",
-    "last_failed_at": "2026-12-08T05:42:01.881Z"
+    "failure_count": 7,
+    "retry_after": "2026-12-12T22:54:45.642Z",
+    "last_failed_at": "2026-12-10T06:54:45.642Z"
   },
   "https://www.samsung.com/sec/support/model/AF70F19D14L1T": {
-    "failure_count": 6,
-    "retry_after": "2026-12-09T13:42:01.881Z",
-    "last_failed_at": "2026-12-08T05:42:01.881Z"
+    "failure_count": 7,
+    "retry_after": "2026-12-12T22:54:45.642Z",
+    "last_failed_at": "2026-12-10T06:54:45.642Z"
   },
   "https://www.samsung.com/sec/support/model/AF70F19D14W1T": {
-    "failure_count": 6,
-    "retry_after": "2026-12-09T13:42:01.881Z",
-    "last_failed_at": "2026-12-08T05:42:01.881Z"
+    "failure_count": 7,
+    "retry_after": "2026-12-12T22:54:45.642Z",
+    "last_failed_at": "2026-12-10T06:54:45.642Z"
   },
   "https://www.samsung.com/sec/support/model/AF90H19D35W1T": {
     "failure_count": 6,
@@ -555,43 +555,43 @@
     "last_failed_at": "2026-12-09T02:41:01.843Z"
   },
   "https://www.samsung.com/sec/support/model/SM-L300NZEAEVT": {
-    "failure_count": 5,
-    "retry_after": "2026-12-09T18:41:01.843Z",
-    "last_failed_at": "2026-12-09T02:41:01.843Z"
+    "failure_count": 6,
+    "retry_after": "2026-12-11T14:54:45.642Z",
+    "last_failed_at": "2026-12-10T06:54:45.642Z"
   },
   "https://www.samsung.com/sec/support/model/SM-L300NZGAEVT": {
-    "failure_count": 5,
-    "retry_after": "2026-12-09T18:41:01.843Z",
-    "last_failed_at": "2026-12-09T02:41:01.843Z"
+    "failure_count": 6,
+    "retry_after": "2026-12-11T14:54:45.642Z",
+    "last_failed_at": "2026-12-10T06:54:45.642Z"
   },
   "https://www.samsung.com/sec/support/model/SM-L310NZGAEVT": {
-    "failure_count": 5,
-    "retry_after": "2026-12-09T18:41:01.843Z",
-    "last_failed_at": "2026-12-09T02:41:01.843Z"
+    "failure_count": 6,
+    "retry_after": "2026-12-11T14:54:45.642Z",
+    "last_failed_at": "2026-12-10T06:54:45.642Z"
   },
   "https://www.samsung.com/sec/support/model/SM-L310NZGAKOO-1": {
-    "failure_count": 5,
-    "retry_after": "2026-12-09T18:41:01.843Z",
-    "last_failed_at": "2026-12-09T02:41:01.843Z"
+    "failure_count": 6,
+    "retry_after": "2026-12-11T14:54:45.642Z",
+    "last_failed_at": "2026-12-10T06:54:45.642Z"
   },
   "https://www.samsung.com/sec/support/model/SM-L310NZSAEVT": {
-    "failure_count": 5,
-    "retry_after": "2026-12-09T18:41:01.843Z",
-    "last_failed_at": "2026-12-09T02:41:01.843Z"
+    "failure_count": 6,
+    "retry_after": "2026-12-11T14:54:45.642Z",
+    "last_failed_at": "2026-12-10T06:54:45.642Z"
   },
   "https://www.samsung.com/sec/support/model/SM-L310NZSAKOO-1": {
-    "failure_count": 5,
-    "retry_after": "2026-12-09T18:41:01.843Z",
-    "last_failed_at": "2026-12-09T02:41:01.843Z"
+    "failure_count": 6,
+    "retry_after": "2026-12-11T14:54:45.642Z",
+    "last_failed_at": "2026-12-10T06:54:45.642Z"
   },
   "https://www.samsung.com/sec/support/model/SM-R530NZAAKOO-1": {
-    "failure_count": 5,
-    "retry_after": "2026-12-09T18:41:01.843Z",
-    "last_failed_at": "2026-12-09T02:41:01.843Z"
+    "failure_count": 6,
+    "retry_after": "2026-12-11T14:54:45.642Z",
+    "last_failed_at": "2026-12-10T06:54:45.642Z"
   },
   "https://www.samsung.com/sec/support/model/SM-R630NZAAKOO-1": {
-    "failure_count": 5,
-    "retry_after": "2026-12-09T18:41:01.843Z",
-    "last_failed_at": "2026-12-09T02:41:01.843Z"
+    "failure_count": 6,
+    "retry_after": "2026-12-11T14:54:45.642Z",
+    "last_failed_at": "2026-12-10T06:54:45.642Z"
   }
 }
