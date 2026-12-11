@@ -175,9 +175,9 @@
     "last_failed_at": "2026-11-17T23:51:41.952Z"
   },
   "https://www.samsung.com/sec/support/model/AF60H17D12BT1": {
-    "failure_count": 9,
-    "retry_after": "2026-12-10T07:56:37.915Z",
-    "last_failed_at": "2026-12-04T23:56:37.915Z"
+    "failure_count": 10,
+    "retry_after": "2026-12-16T16:33:13.554Z",
+    "last_failed_at": "2026-12-11T08:33:13.554Z"
   },
   "https://www.samsung.com/sec/support/model/cup-pizza-select-008": {
     "failure_count": 9,
@@ -550,9 +550,9 @@
     "last_failed_at": "2026-12-10T06:54:45.642Z"
   },
   "https://www.samsung.com/sec/support/model/AF90H19D35W1T": {
-    "failure_count": 6,
-    "retry_after": "2026-12-10T10:41:01.843Z",
-    "last_failed_at": "2026-12-09T02:41:01.843Z"
+    "failure_count": 7,
+    "retry_after": "2026-12-14T00:33:13.554Z",
+    "last_failed_at": "2026-12-11T08:33:13.554Z"
   },
   "https://www.samsung.com/sec/support/model/SM-L300NZEAEVT": {
     "failure_count": 6,
