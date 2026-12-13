@@ -514,40 +514,25 @@
     "retry_after": "2026-12-17T16:47:17.081Z",
     "last_failed_at": "2026-12-12T08:47:17.081Z"
   },
-  "https://www.samsung.com/sec/support/model/AF70F17D14G1T": {
-    "failure_count": 7,
-    "retry_after": "2026-12-12T22:54:45.642Z",
-    "last_failed_at": "2026-12-10T06:54:45.642Z"
-  },
-  "https://www.samsung.com/sec/support/model/AF70F17D14L1T": {
-    "failure_count": 7,
-    "retry_after": "2026-12-12T22:54:45.642Z",
-    "last_failed_at": "2026-12-10T06:54:45.642Z"
-  },
-  "https://www.samsung.com/sec/support/model/AF70F17D14W1T": {
-    "failure_count": 7,
-    "retry_after": "2026-12-12T22:54:45.642Z",
-    "last_failed_at": "2026-12-10T06:54:45.642Z"
-  },
   "https://www.samsung.com/sec/support/model/AF70F19D14B1T": {
-    "failure_count": 7,
-    "retry_after": "2026-12-12T22:54:45.642Z",
-    "last_failed_at": "2026-12-10T06:54:45.642Z"
+    "failure_count": 8,
+    "retry_after": "2026-12-18T14:52:55.688Z",
+    "last_failed_at": "2026-12-13T06:52:55.688Z"
   },
   "https://www.samsung.com/sec/support/model/AF70F19D14G1T": {
-    "failure_count": 7,
-    "retry_after": "2026-12-12T22:54:45.642Z",
-    "last_failed_at": "2026-12-10T06:54:45.642Z"
+    "failure_count": 8,
+    "retry_after": "2026-12-18T14:52:55.688Z",
+    "last_failed_at": "2026-12-13T06:52:55.688Z"
   },
   "https://www.samsung.com/sec/support/model/AF70F19D14L1T": {
-    "failure_count": 7,
-    "retry_after": "2026-12-12T22:54:45.642Z",
-    "last_failed_at": "2026-12-10T06:54:45.642Z"
+    "failure_count": 8,
+    "retry_after": "2026-12-18T14:52:55.688Z",
+    "last_failed_at": "2026-12-13T06:52:55.688Z"
   },
   "https://www.samsung.com/sec/support/model/AF70F19D14W1T": {
-    "failure_count": 7,
-    "retry_after": "2026-12-12T22:54:45.642Z",
-    "last_failed_at": "2026-12-10T06:54:45.642Z"
+    "failure_count": 8,
+    "retry_after": "2026-12-18T14:52:55.688Z",
+    "last_failed_at": "2026-12-13T06:52:55.688Z"
   },
   "https://www.samsung.com/sec/support/model/AF90H19D35W1T": {
     "failure_count": 7,

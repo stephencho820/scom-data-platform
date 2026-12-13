@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
   "market": "kr",
-  "checked_at": "2026-12-12T08:47:17.081Z",
+  "checked_at": "2026-12-13T06:52:55.688Z",
   "policy": "immutable-once, versioned-on-change, offers-from-verified-source-only",
   "stats": {
-    "new_skus": 18,
-    "master_changed": 270,
+    "new_skus": 75,
+    "master_changed": 222,
     "specs_enriched_or_corrected": 0,
-    "offers_changed": 29,
+    "offers_changed": 1,
     "commerce_changed": 0,
-    "support_changed": 53,
-    "offers_verified": 414,
+    "support_changed": 21,
+    "offers_verified": 412,
     "commerce_verified": 0,
-    "unchanged_master": 1307
+    "unchanged_master": 1373
   },
   "urls_attempted": 120,
-  "crawl_failures": 30
+  "crawl_failures": 4
 }
