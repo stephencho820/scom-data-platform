@@ -1,6 +1,6 @@
 {
   "market": "kr",
-  "generated_at": "2026-12-13T06:52:55.688Z",
+  "generated_at": "2026-12-14T07:03:30.966Z",
   "ready": false,
   "gates": {
     "current_catalog_coverage": false,
@@ -11,13 +11,13 @@
     "unresolved_products_zero": false
   },
   "counts": {
-    "sku_registry": 1670,
-    "current_skus": 1141,
-    "current_skus_with_specs": 136,
-    "support_resources": 1757,
+    "sku_registry": 1688,
+    "current_skus": 1072,
+    "current_skus_with_specs": 135,
+    "support_resources": 1839,
     "support_linked_current_skus": 0,
     "legacy_skus": 0,
-    "unverified_skus": 12,
+    "unverified_skus": 19,
     "other_bu_skus": 9
   },
   "failed_catalog_sources": []
