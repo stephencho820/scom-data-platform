@@ -575,8 +575,13 @@
     "last_failed_at": "2026-12-15T13:19:08.854Z"
   },
   "https://www.samsung.com/sec/support/model/AF90H17D35W1T": {
+    "failure_count": 2,
+    "retry_after": "2026-12-16T10:05:06.855Z",
+    "last_failed_at": "2026-12-16T08:05:06.855Z"
+  },
+  "https://www.samsung.com/sec/monitors/accessories-ha-msb-stand-bk-d2c/HA-MSB-STAND-BK/": {
     "failure_count": 1,
-    "retry_after": "2026-12-15T14:19:08.854Z",
-    "last_failed_at": "2026-12-15T13:19:08.854Z"
+    "retry_after": "2026-12-16T09:05:06.855Z",
+    "last_failed_at": "2026-12-16T08:05:06.855Z"
   }
 }
